@@ -1,0 +1,3530 @@
+[
+  {
+    "map": "CeladonCity_GameCorner",
+    "region": "MAPSEC_CELADON_CITY",
+    "name_hint": "RocketGrunt",
+    "script": "CeladonCity_GameCorner_EventScript_RocketGrunt",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKET_M"
+  },
+  {
+    "map": "CeladonCity_Gym",
+    "region": "MAPSEC_CELADON_CITY",
+    "name_hint": "Kay",
+    "script": "CeladonCity_Gym_EventScript_Kay",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_LASS"
+  },
+  {
+    "map": "CeladonCity_Gym",
+    "region": "MAPSEC_CELADON_CITY",
+    "name_hint": "Bridget",
+    "script": "CeladonCity_Gym_EventScript_Bridget",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BEAUTY"
+  },
+  {
+    "map": "CeladonCity_Gym",
+    "region": "MAPSEC_CELADON_CITY",
+    "name_hint": "Tina",
+    "script": "CeladonCity_Gym_EventScript_Tina",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_PICNICKER"
+  },
+  {
+    "map": "CeladonCity_Gym",
+    "region": "MAPSEC_CELADON_CITY",
+    "name_hint": "Tamia",
+    "script": "CeladonCity_Gym_EventScript_Tamia",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BEAUTY"
+  },
+  {
+    "map": "CeladonCity_Gym",
+    "region": "MAPSEC_CELADON_CITY",
+    "name_hint": "Lori",
+    "script": "CeladonCity_Gym_EventScript_Lori",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BEAUTY"
+  },
+  {
+    "map": "CeladonCity_Gym",
+    "region": "MAPSEC_CELADON_CITY",
+    "name_hint": "Lisa",
+    "script": "CeladonCity_Gym_EventScript_Lisa",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_LASS"
+  },
+  {
+    "map": "CeladonCity_Gym",
+    "region": "MAPSEC_CELADON_CITY",
+    "name_hint": "Mary",
+    "script": "CeladonCity_Gym_EventScript_Mary",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_COOLTRAINER_F"
+  },
+  {
+    "map": "CeruleanCity_Gym",
+    "region": "MAPSEC_CERULEAN_CITY",
+    "name_hint": "Luis",
+    "script": "CeruleanCity_Gym_EventScript_Luis",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SWIMMER_M_WATER"
+  },
+  {
+    "map": "CeruleanCity_Gym",
+    "region": "MAPSEC_CERULEAN_CITY",
+    "name_hint": "Diana",
+    "script": "CeruleanCity_Gym_EventScript_Diana",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_PICNICKER"
+  },
+  {
+    "map": "CinnabarIsland_Gym",
+    "region": "MAPSEC_CINNABAR_ISLAND",
+    "name_hint": "Quinn",
+    "script": "CinnabarIsland_Gym_EventScript_Quinn",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SUPER_NERD"
+  },
+  {
+    "map": "CinnabarIsland_Gym",
+    "region": "MAPSEC_CINNABAR_ISLAND",
+    "name_hint": "Erik",
+    "script": "CinnabarIsland_Gym_EventScript_Erik",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SCIENTIST"
+  },
+  {
+    "map": "CinnabarIsland_Gym",
+    "region": "MAPSEC_CINNABAR_ISLAND",
+    "name_hint": "Avery",
+    "script": "CinnabarIsland_Gym_EventScript_Avery",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SCIENTIST"
+  },
+  {
+    "map": "CinnabarIsland_Gym",
+    "region": "MAPSEC_CINNABAR_ISLAND",
+    "name_hint": "Ramon",
+    "script": "CinnabarIsland_Gym_EventScript_Ramon",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SUPER_NERD"
+  },
+  {
+    "map": "CinnabarIsland_Gym",
+    "region": "MAPSEC_CINNABAR_ISLAND",
+    "name_hint": "Derek",
+    "script": "CinnabarIsland_Gym_EventScript_Derek",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SCIENTIST"
+  },
+  {
+    "map": "CinnabarIsland_Gym",
+    "region": "MAPSEC_CINNABAR_ISLAND",
+    "name_hint": "Dusty",
+    "script": "CinnabarIsland_Gym_EventScript_Dusty",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SUPER_NERD"
+  },
+  {
+    "map": "CinnabarIsland_Gym",
+    "region": "MAPSEC_CINNABAR_ISLAND",
+    "name_hint": "Zac",
+    "script": "CinnabarIsland_Gym_EventScript_Zac",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SCIENTIST"
+  },
+  {
+    "map": "FiveIsland_LostCave_Room1",
+    "region": "MAPSEC_LOST_CAVE",
+    "name_hint": "Lawson",
+    "script": "FiveIsland_LostCave_Room1_EventScript_Lawson",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_HIKER"
+  },
+  {
+    "map": "FiveIsland_LostCave_Room4",
+    "region": "MAPSEC_LOST_CAVE",
+    "name_hint": "Laura",
+    "script": "FiveIsland_LostCave_Room4_EventScript_Laura",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_WOMAN_1"
+  },
+  {
+    "map": "FiveIsland_Meadow",
+    "region": "MAPSEC_FIVE_ISLE_MEADOW",
+    "name_hint": "Rocket3",
+    "script": "FiveIsland_Meadow_EventScript_Rocket3",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKET_F"
+  },
+  {
+    "map": "FiveIsland_Meadow",
+    "region": "MAPSEC_FIVE_ISLE_MEADOW",
+    "name_hint": "Rocket1",
+    "script": "FiveIsland_Meadow_EventScript_Rocket1",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKET_M"
+  },
+  {
+    "map": "FiveIsland_Meadow",
+    "region": "MAPSEC_FIVE_ISLE_MEADOW",
+    "name_hint": "Rocket2",
+    "script": "FiveIsland_Meadow_EventScript_Rocket2",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKET_M"
+  },
+  {
+    "map": "FiveIsland_MemorialPillar",
+    "region": "MAPSEC_MEMORIAL_PILLAR",
+    "name_hint": "Milo",
+    "script": "FiveIsland_MemorialPillar_EventScript_Milo",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKER"
+  },
+  {
+    "map": "FiveIsland_MemorialPillar",
+    "region": "MAPSEC_MEMORIAL_PILLAR",
+    "name_hint": "Chaz",
+    "script": "FiveIsland_MemorialPillar_EventScript_Chaz",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKER"
+  },
+  {
+    "map": "FiveIsland_MemorialPillar",
+    "region": "MAPSEC_MEMORIAL_PILLAR",
+    "name_hint": "Harold",
+    "script": "FiveIsland_MemorialPillar_EventScript_Harold",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKER"
+  },
+  {
+    "map": "FiveIsland_ResortGorgeous",
+    "region": "MAPSEC_RESORT_GORGEOUS",
+    "name_hint": "Daisy",
+    "script": "FiveIsland_ResortGorgeous_EventScript_Daisy",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_LASS"
+  },
+  {
+    "map": "FiveIsland_ResortGorgeous",
+    "region": "MAPSEC_RESORT_GORGEOUS",
+    "name_hint": "Celina",
+    "script": "FiveIsland_ResortGorgeous_EventScript_Celina",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_LASS"
+  },
+  {
+    "map": "FiveIsland_ResortGorgeous",
+    "region": "MAPSEC_RESORT_GORGEOUS",
+    "name_hint": "Rayna",
+    "script": "FiveIsland_ResortGorgeous_EventScript_Rayna",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_LASS"
+  },
+  {
+    "map": "FiveIsland_ResortGorgeous",
+    "region": "MAPSEC_RESORT_GORGEOUS",
+    "name_hint": "Jacki",
+    "script": "FiveIsland_ResortGorgeous_EventScript_Jacki",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_WOMAN_2"
+  },
+  {
+    "map": "FiveIsland_ResortGorgeous",
+    "region": "MAPSEC_RESORT_GORGEOUS",
+    "name_hint": "Gillian",
+    "script": "FiveIsland_ResortGorgeous_EventScript_Gillian",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_WOMAN_2"
+  },
+  {
+    "map": "FiveIsland_ResortGorgeous",
+    "region": "MAPSEC_RESORT_GORGEOUS",
+    "name_hint": "Destin",
+    "script": "FiveIsland_ResortGorgeous_EventScript_Destin",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_YOUNGSTER"
+  },
+  {
+    "map": "FiveIsland_ResortGorgeous",
+    "region": "MAPSEC_RESORT_GORGEOUS",
+    "name_hint": "Toby",
+    "script": "FiveIsland_ResortGorgeous_EventScript_Toby",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SWIMMER_M_WATER"
+  },
+  {
+    "map": "FiveIsland_RocketWarehouse",
+    "region": "MAPSEC_ROCKET_WAREHOUSE",
+    "name_hint": "Grunt2",
+    "script": "FiveIsland_RocketWarehouse_EventScript_Grunt2",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKET_M"
+  },
+  {
+    "map": "FiveIsland_RocketWarehouse",
+    "region": "MAPSEC_ROCKET_WAREHOUSE",
+    "name_hint": "Grunt3",
+    "script": "FiveIsland_RocketWarehouse_EventScript_Grunt3",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKET_M"
+  },
+  {
+    "map": "FiveIsland_RocketWarehouse",
+    "region": "MAPSEC_ROCKET_WAREHOUSE",
+    "name_hint": "Admin1",
+    "script": "FiveIsland_RocketWarehouse_EventScript_Admin1",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKET_F"
+  },
+  {
+    "map": "FiveIsland_RocketWarehouse",
+    "region": "MAPSEC_ROCKET_WAREHOUSE",
+    "name_hint": "Admin2",
+    "script": "FiveIsland_RocketWarehouse_EventScript_Admin2",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKET_M"
+  },
+  {
+    "map": "FiveIsland_RocketWarehouse",
+    "region": "MAPSEC_ROCKET_WAREHOUSE",
+    "name_hint": "Grunt1",
+    "script": "FiveIsland_RocketWarehouse_EventScript_Grunt1",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKET_F"
+  },
+  {
+    "map": "FiveIsland_RocketWarehouse",
+    "region": "MAPSEC_ROCKET_WAREHOUSE",
+    "name_hint": "Gideon",
+    "script": "FiveIsland_RocketWarehouse_EventScript_Gideon",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SCIENTIST"
+  },
+  {
+    "map": "FiveIsland_WaterLabyrinth",
+    "region": "MAPSEC_WATER_LABYRINTH",
+    "name_hint": "Alize",
+    "script": "FiveIsland_WaterLabyrinth_EventScript_Alize",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_WOMAN_2"
+  },
+  {
+    "map": "FuchsiaCity_Gym",
+    "region": "MAPSEC_FUCHSIA_CITY",
+    "name_hint": "Kayden",
+    "script": "FuchsiaCity_Gym_EventScript_Kayden",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKER"
+  },
+  {
+    "map": "FuchsiaCity_Gym",
+    "region": "MAPSEC_FUCHSIA_CITY",
+    "name_hint": "Shawn",
+    "script": "FuchsiaCity_Gym_EventScript_Shawn",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKER"
+  },
+  {
+    "map": "FuchsiaCity_Gym",
+    "region": "MAPSEC_FUCHSIA_CITY",
+    "name_hint": "Kirk",
+    "script": "FuchsiaCity_Gym_EventScript_Kirk",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKER"
+  },
+  {
+    "map": "FuchsiaCity_Gym",
+    "region": "MAPSEC_FUCHSIA_CITY",
+    "name_hint": "Edgar",
+    "script": "FuchsiaCity_Gym_EventScript_Edgar",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_MAN"
+  },
+  {
+    "map": "FuchsiaCity_Gym",
+    "region": "MAPSEC_FUCHSIA_CITY",
+    "name_hint": "Phil",
+    "script": "FuchsiaCity_Gym_EventScript_Phil",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_MAN"
+  },
+  {
+    "map": "FuchsiaCity_Gym",
+    "region": "MAPSEC_FUCHSIA_CITY",
+    "name_hint": "Nate",
+    "script": "FuchsiaCity_Gym_EventScript_Nate",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKER"
+  },
+  {
+    "map": "MtEmber_Exterior",
+    "region": "MAPSEC_MT_EMBER",
+    "name_hint": "Jocelyn",
+    "script": "MtEmber_Exterior_EventScript_Jocelyn",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BATTLE_GIRL"
+  },
+  {
+    "map": "MtEmber_Exterior",
+    "region": "MAPSEC_MT_EMBER",
+    "name_hint": "Logan",
+    "script": "MtEmber_Exterior_EventScript_Logan",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_CAMPER"
+  },
+  {
+    "map": "MtEmber_Exterior",
+    "region": "MAPSEC_MT_EMBER",
+    "name_hint": "Beth",
+    "script": "MtEmber_Exterior_EventScript_Beth",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_PICNICKER"
+  },
+  {
+    "map": "MtMoon_1F",
+    "region": "MAPSEC_MT_MOON",
+    "name_hint": "Iris",
+    "script": "MtMoon_1F_EventScript_Iris",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_LASS"
+  },
+  {
+    "map": "MtMoon_1F",
+    "region": "MAPSEC_MT_MOON",
+    "name_hint": "Robby",
+    "script": "MtMoon_1F_EventScript_Robby",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BUG_CATCHER"
+  },
+  {
+    "map": "MtMoon_1F",
+    "region": "MAPSEC_MT_MOON",
+    "name_hint": "Jovan",
+    "script": "MtMoon_1F_EventScript_Jovan",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SCIENTIST"
+  },
+  {
+    "map": "MtMoon_1F",
+    "region": "MAPSEC_MT_MOON",
+    "name_hint": "Miriam",
+    "script": "MtMoon_1F_EventScript_Miriam",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_LASS"
+  },
+  {
+    "map": "MtMoon_1F",
+    "region": "MAPSEC_MT_MOON",
+    "name_hint": "Kent",
+    "script": "MtMoon_1F_EventScript_Kent",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BUG_CATCHER"
+  },
+  {
+    "map": "MtMoon_1F",
+    "region": "MAPSEC_MT_MOON",
+    "name_hint": "Josh",
+    "script": "MtMoon_1F_EventScript_Josh",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_YOUNGSTER"
+  },
+  {
+    "map": "MtMoon_1F",
+    "region": "MAPSEC_MT_MOON",
+    "name_hint": "Marcos",
+    "script": "MtMoon_1F_EventScript_Marcos",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_HIKER"
+  },
+  {
+    "map": "MtMoon_B2F",
+    "region": "MAPSEC_MT_MOON",
+    "name_hint": "Grunt4",
+    "script": "MtMoon_B2F_EventScript_Grunt4",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKET_M"
+  },
+  {
+    "map": "MtMoon_B2F",
+    "region": "MAPSEC_MT_MOON",
+    "name_hint": "Grunt1",
+    "script": "MtMoon_B2F_EventScript_Grunt1",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKET_M"
+  },
+  {
+    "map": "MtMoon_B2F",
+    "region": "MAPSEC_MT_MOON",
+    "name_hint": "Grunt3",
+    "script": "MtMoon_B2F_EventScript_Grunt3",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKET_M"
+  },
+  {
+    "map": "MtMoon_B2F",
+    "region": "MAPSEC_MT_MOON",
+    "name_hint": "Grunt2",
+    "script": "MtMoon_B2F_EventScript_Grunt2",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKET_M"
+  },
+  {
+    "map": "OneIsland_KindleRoad",
+    "region": "MAPSEC_KINDLE_ROAD",
+    "name_hint": "Maria",
+    "script": "OneIsland_KindleRoad_EventScript_Maria",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SWIMMER_F_WATER"
+  },
+  {
+    "map": "OneIsland_KindleRoad",
+    "region": "MAPSEC_KINDLE_ROAD",
+    "name_hint": "Abigail",
+    "script": "OneIsland_KindleRoad_EventScript_Abigail",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SWIMMER_F_LAND"
+  },
+  {
+    "map": "OneIsland_KindleRoad",
+    "region": "MAPSEC_KINDLE_ROAD",
+    "name_hint": "Finn",
+    "script": "OneIsland_KindleRoad_EventScript_Finn",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SWIMMER_M_WATER"
+  },
+  {
+    "map": "OneIsland_KindleRoad",
+    "region": "MAPSEC_KINDLE_ROAD",
+    "name_hint": "Garrett",
+    "script": "OneIsland_KindleRoad_EventScript_Garrett",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SWIMMER_M_LAND"
+  },
+  {
+    "map": "OneIsland_KindleRoad",
+    "region": "MAPSEC_KINDLE_ROAD",
+    "name_hint": "Tommy",
+    "script": "OneIsland_KindleRoad_EventScript_Tommy",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_FISHER"
+  },
+  {
+    "map": "OneIsland_KindleRoad",
+    "region": "MAPSEC_KINDLE_ROAD",
+    "name_hint": "Sharon",
+    "script": "OneIsland_KindleRoad_EventScript_Sharon",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BATTLE_GIRL"
+  },
+  {
+    "map": "OneIsland_KindleRoad",
+    "region": "MAPSEC_KINDLE_ROAD",
+    "name_hint": "Tanya",
+    "script": "OneIsland_KindleRoad_EventScript_Tanya",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BATTLE_GIRL"
+  },
+  {
+    "map": "OneIsland_KindleRoad",
+    "region": "MAPSEC_KINDLE_ROAD",
+    "name_hint": "Shea",
+    "script": "OneIsland_KindleRoad_EventScript_Shea",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BLACKBELT"
+  },
+  {
+    "map": "OneIsland_KindleRoad",
+    "region": "MAPSEC_KINDLE_ROAD",
+    "name_hint": "Hugh",
+    "script": "OneIsland_KindleRoad_EventScript_Hugh",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BLACKBELT"
+  },
+  {
+    "map": "OneIsland_KindleRoad",
+    "region": "MAPSEC_KINDLE_ROAD",
+    "name_hint": "Bryce",
+    "script": "OneIsland_KindleRoad_EventScript_Bryce",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_CAMPER"
+  },
+  {
+    "map": "OneIsland_KindleRoad",
+    "region": "MAPSEC_KINDLE_ROAD",
+    "name_hint": "Claire",
+    "script": "OneIsland_KindleRoad_EventScript_Claire",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_PICNICKER"
+  },
+  {
+    "map": "OneIsland_KindleRoad",
+    "region": "MAPSEC_KINDLE_ROAD",
+    "name_hint": "Mik",
+    "script": "OneIsland_KindleRoad_EventScript_Mik",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BLACKBELT"
+  },
+  {
+    "map": "OneIsland_KindleRoad",
+    "region": "MAPSEC_KINDLE_ROAD",
+    "name_hint": "Kia",
+    "script": "OneIsland_KindleRoad_EventScript_Kia",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BATTLE_GIRL"
+  },
+  {
+    "map": "OneIsland_TreasureBeach",
+    "region": "MAPSEC_TREASURE_BEACH",
+    "name_hint": "Amara",
+    "script": "OneIsland_TreasureBeach_EventScript_Amara",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SWIMMER_F_WATER"
+  },
+  {
+    "map": "PewterCity_Gym",
+    "region": "MAPSEC_PEWTER_CITY",
+    "name_hint": "Liam",
+    "script": "PewterCity_Gym_EventScript_Liam",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_CAMPER"
+  },
+  {
+    "map": "PokemonMansion_1F",
+    "region": "MAPSEC_POKEMON_MANSION",
+    "name_hint": "Ted",
+    "script": "PokemonMansion_1F_EventScript_Ted",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SCIENTIST"
+  },
+  {
+    "map": "PokemonMansion_1F",
+    "region": "MAPSEC_POKEMON_MANSION",
+    "name_hint": "Johnson",
+    "script": "PokemonMansion_1F_EventScript_Johnson",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_YOUNGSTER"
+  },
+  {
+    "map": "PokemonMansion_2F",
+    "region": "MAPSEC_POKEMON_MANSION",
+    "name_hint": "Arnie",
+    "script": "PokemonMansion_2F_EventScript_Arnie",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SUPER_NERD"
+  },
+  {
+    "map": "PokemonMansion_3F",
+    "region": "MAPSEC_POKEMON_MANSION",
+    "name_hint": "Simon",
+    "script": "PokemonMansion_3F_EventScript_Simon",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SUPER_NERD"
+  },
+  {
+    "map": "PokemonMansion_3F",
+    "region": "MAPSEC_POKEMON_MANSION",
+    "name_hint": "Braydon",
+    "script": "PokemonMansion_3F_EventScript_Braydon",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SCIENTIST"
+  },
+  {
+    "map": "PokemonMansion_B1F",
+    "region": "MAPSEC_POKEMON_MANSION",
+    "name_hint": "Lewis",
+    "script": "PokemonMansion_B1F_EventScript_Lewis",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SUPER_NERD"
+  },
+  {
+    "map": "PokemonMansion_B1F",
+    "region": "MAPSEC_POKEMON_MANSION",
+    "name_hint": "Ivan",
+    "script": "PokemonMansion_B1F_EventScript_Ivan",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SCIENTIST"
+  },
+  {
+    "map": "PokemonTower_3F",
+    "region": "MAPSEC_POKEMON_TOWER",
+    "name_hint": "Patricia",
+    "script": "PokemonTower_3F_EventScript_Patricia",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_CHANNELER"
+  },
+  {
+    "map": "PokemonTower_3F",
+    "region": "MAPSEC_POKEMON_TOWER",
+    "name_hint": "Carly",
+    "script": "PokemonTower_3F_EventScript_Carly",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_CHANNELER"
+  },
+  {
+    "map": "PokemonTower_3F",
+    "region": "MAPSEC_POKEMON_TOWER",
+    "name_hint": "Hope",
+    "script": "PokemonTower_3F_EventScript_Hope",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_CHANNELER"
+  },
+  {
+    "map": "PokemonTower_4F",
+    "region": "MAPSEC_POKEMON_TOWER",
+    "name_hint": "Laurel",
+    "script": "PokemonTower_4F_EventScript_Laurel",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_CHANNELER"
+  },
+  {
+    "map": "PokemonTower_4F",
+    "region": "MAPSEC_POKEMON_TOWER",
+    "name_hint": "Jody",
+    "script": "PokemonTower_4F_EventScript_Jody",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_CHANNELER"
+  },
+  {
+    "map": "PokemonTower_4F",
+    "region": "MAPSEC_POKEMON_TOWER",
+    "name_hint": "Paula",
+    "script": "PokemonTower_4F_EventScript_Paula",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_CHANNELER"
+  },
+  {
+    "map": "PokemonTower_5F",
+    "region": "MAPSEC_POKEMON_TOWER",
+    "name_hint": "Ruth",
+    "script": "PokemonTower_5F_EventScript_Ruth",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_CHANNELER"
+  },
+  {
+    "map": "PokemonTower_5F",
+    "region": "MAPSEC_POKEMON_TOWER",
+    "name_hint": "Tammy",
+    "script": "PokemonTower_5F_EventScript_Tammy",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_CHANNELER"
+  },
+  {
+    "map": "PokemonTower_5F",
+    "region": "MAPSEC_POKEMON_TOWER",
+    "name_hint": "Karina",
+    "script": "PokemonTower_5F_EventScript_Karina",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_CHANNELER"
+  },
+  {
+    "map": "PokemonTower_5F",
+    "region": "MAPSEC_POKEMON_TOWER",
+    "name_hint": "Janae",
+    "script": "PokemonTower_5F_EventScript_Janae",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_CHANNELER"
+  },
+  {
+    "map": "PokemonTower_6F",
+    "region": "MAPSEC_POKEMON_TOWER",
+    "name_hint": "Angelica",
+    "script": "PokemonTower_6F_EventScript_Angelica",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_CHANNELER"
+  },
+  {
+    "map": "PokemonTower_6F",
+    "region": "MAPSEC_POKEMON_TOWER",
+    "name_hint": "Jennifer",
+    "script": "PokemonTower_6F_EventScript_Jennifer",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_CHANNELER"
+  },
+  {
+    "map": "PokemonTower_6F",
+    "region": "MAPSEC_POKEMON_TOWER",
+    "name_hint": "Emilia",
+    "script": "PokemonTower_6F_EventScript_Emilia",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_CHANNELER"
+  },
+  {
+    "map": "PokemonTower_7F",
+    "region": "MAPSEC_POKEMON_TOWER",
+    "name_hint": "Grunt1",
+    "script": "PokemonTower_7F_EventScript_Grunt1",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKET_M"
+  },
+  {
+    "map": "PokemonTower_7F",
+    "region": "MAPSEC_POKEMON_TOWER",
+    "name_hint": "Grunt2",
+    "script": "PokemonTower_7F_EventScript_Grunt2",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKET_M"
+  },
+  {
+    "map": "PokemonTower_7F",
+    "region": "MAPSEC_POKEMON_TOWER",
+    "name_hint": "Grunt3",
+    "script": "PokemonTower_7F_EventScript_Grunt3",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKET_M"
+  },
+  {
+    "map": "RockTunnel_1F",
+    "region": "MAPSEC_ROCK_TUNNEL",
+    "name_hint": "Dana",
+    "script": "RockTunnel_1F_EventScript_Dana",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_PICNICKER"
+  },
+  {
+    "map": "RockTunnel_1F",
+    "region": "MAPSEC_ROCK_TUNNEL",
+    "name_hint": "Ariana",
+    "script": "RockTunnel_1F_EventScript_Ariana",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_PICNICKER"
+  },
+  {
+    "map": "RockTunnel_1F",
+    "region": "MAPSEC_ROCK_TUNNEL",
+    "name_hint": "Leah",
+    "script": "RockTunnel_1F_EventScript_Leah",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_PICNICKER"
+  },
+  {
+    "map": "RockTunnel_1F",
+    "region": "MAPSEC_ROCK_TUNNEL",
+    "name_hint": "Lucas",
+    "script": "RockTunnel_1F_EventScript_Lucas",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_HIKER"
+  },
+  {
+    "map": "RockTunnel_1F",
+    "region": "MAPSEC_ROCK_TUNNEL",
+    "name_hint": "Oliver",
+    "script": "RockTunnel_1F_EventScript_Oliver",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_HIKER"
+  },
+  {
+    "map": "RockTunnel_1F",
+    "region": "MAPSEC_ROCK_TUNNEL",
+    "name_hint": "Lenny",
+    "script": "RockTunnel_1F_EventScript_Lenny",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_HIKER"
+  },
+  {
+    "map": "RockTunnel_1F",
+    "region": "MAPSEC_ROCK_TUNNEL",
+    "name_hint": "Ashton",
+    "script": "RockTunnel_1F_EventScript_Ashton",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SUPER_NERD"
+  },
+  {
+    "map": "RockTunnel_B1F",
+    "region": "MAPSEC_ROCK_TUNNEL",
+    "name_hint": "Cooper",
+    "script": "RockTunnel_B1F_EventScript_Cooper",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SUPER_NERD"
+  },
+  {
+    "map": "RockTunnel_B1F",
+    "region": "MAPSEC_ROCK_TUNNEL",
+    "name_hint": "Dudley",
+    "script": "RockTunnel_B1F_EventScript_Dudley",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_HIKER"
+  },
+  {
+    "map": "RockTunnel_B1F",
+    "region": "MAPSEC_ROCK_TUNNEL",
+    "name_hint": "Sofia",
+    "script": "RockTunnel_B1F_EventScript_Sofia",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_PICNICKER"
+  },
+  {
+    "map": "RockTunnel_B1F",
+    "region": "MAPSEC_ROCK_TUNNEL",
+    "name_hint": "Allen",
+    "script": "RockTunnel_B1F_EventScript_Allen",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_HIKER"
+  },
+  {
+    "map": "RockTunnel_B1F",
+    "region": "MAPSEC_ROCK_TUNNEL",
+    "name_hint": "Eric",
+    "script": "RockTunnel_B1F_EventScript_Eric",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_HIKER"
+  },
+  {
+    "map": "RockTunnel_B1F",
+    "region": "MAPSEC_ROCK_TUNNEL",
+    "name_hint": "Steve",
+    "script": "RockTunnel_B1F_EventScript_Steve",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SUPER_NERD"
+  },
+  {
+    "map": "RockTunnel_B1F",
+    "region": "MAPSEC_ROCK_TUNNEL",
+    "name_hint": "Martha",
+    "script": "RockTunnel_B1F_EventScript_Martha",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_PICNICKER"
+  },
+  {
+    "map": "RockTunnel_B1F",
+    "region": "MAPSEC_ROCK_TUNNEL",
+    "name_hint": "Winston",
+    "script": "RockTunnel_B1F_EventScript_Winston",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SUPER_NERD"
+  },
+  {
+    "map": "RocketHideout_B1F",
+    "region": "MAPSEC_ROCKET_HIDEOUT",
+    "name_hint": "Grunt2",
+    "script": "RocketHideout_B1F_EventScript_Grunt2",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKET_M"
+  },
+  {
+    "map": "RocketHideout_B1F",
+    "region": "MAPSEC_ROCKET_HIDEOUT",
+    "name_hint": "Grunt1",
+    "script": "RocketHideout_B1F_EventScript_Grunt1",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKET_M"
+  },
+  {
+    "map": "RocketHideout_B1F",
+    "region": "MAPSEC_ROCKET_HIDEOUT",
+    "name_hint": "Grunt4",
+    "script": "RocketHideout_B1F_EventScript_Grunt4",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKET_M"
+  },
+  {
+    "map": "RocketHideout_B1F",
+    "region": "MAPSEC_ROCKET_HIDEOUT",
+    "name_hint": "Grunt3",
+    "script": "RocketHideout_B1F_EventScript_Grunt3",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKET_M"
+  },
+  {
+    "map": "RocketHideout_B1F",
+    "region": "MAPSEC_ROCKET_HIDEOUT",
+    "name_hint": "Grunt5",
+    "script": "RocketHideout_B1F_EventScript_Grunt5",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKET_M"
+  },
+  {
+    "map": "RocketHideout_B2F",
+    "region": "MAPSEC_ROCKET_HIDEOUT",
+    "name_hint": "Grunt",
+    "script": "RocketHideout_B2F_EventScript_Grunt",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKET_M"
+  },
+  {
+    "map": "RocketHideout_B3F",
+    "region": "MAPSEC_ROCKET_HIDEOUT",
+    "name_hint": "Grunt2",
+    "script": "RocketHideout_B3F_EventScript_Grunt2",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKET_M"
+  },
+  {
+    "map": "RocketHideout_B3F",
+    "region": "MAPSEC_ROCKET_HIDEOUT",
+    "name_hint": "Grunt1",
+    "script": "RocketHideout_B3F_EventScript_Grunt1",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKET_M"
+  },
+  {
+    "map": "RocketHideout_B4F",
+    "region": "MAPSEC_ROCKET_HIDEOUT",
+    "name_hint": "Grunt1",
+    "script": "RocketHideout_B4F_EventScript_Grunt1",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKET_M"
+  },
+  {
+    "map": "RocketHideout_B4F",
+    "region": "MAPSEC_ROCKET_HIDEOUT",
+    "name_hint": "Grunt3",
+    "script": "RocketHideout_B4F_EventScript_Grunt3",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKET_M"
+  },
+  {
+    "map": "RocketHideout_B4F",
+    "region": "MAPSEC_ROCKET_HIDEOUT",
+    "name_hint": "Grunt2",
+    "script": "RocketHideout_B4F_EventScript_Grunt2",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKET_M"
+  },
+  {
+    "map": "Route10",
+    "region": "MAPSEC_ROUTE_10",
+    "name_hint": "Carol",
+    "script": "Route10_EventScript_Carol",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_PICNICKER"
+  },
+  {
+    "map": "Route10",
+    "region": "MAPSEC_ROUTE_10",
+    "name_hint": "Clark",
+    "script": "Route10_EventScript_Clark",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_HIKER"
+  },
+  {
+    "map": "Route10",
+    "region": "MAPSEC_ROUTE_10",
+    "name_hint": "Herman",
+    "script": "Route10_EventScript_Herman",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SUPER_NERD"
+  },
+  {
+    "map": "Route10",
+    "region": "MAPSEC_ROUTE_10",
+    "name_hint": "Trent",
+    "script": "Route10_EventScript_Trent",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_HIKER"
+  },
+  {
+    "map": "Route10",
+    "region": "MAPSEC_ROUTE_10",
+    "name_hint": "Mark",
+    "script": "Route10_EventScript_Mark",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SUPER_NERD"
+  },
+  {
+    "map": "Route10",
+    "region": "MAPSEC_ROUTE_10",
+    "name_hint": "Heidi",
+    "script": "Route10_EventScript_Heidi",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_PICNICKER"
+  },
+  {
+    "map": "Route11",
+    "region": "MAPSEC_ROUTE_11",
+    "name_hint": "Eddie",
+    "script": "Route11_EventScript_Eddie",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_YOUNGSTER"
+  },
+  {
+    "map": "Route11",
+    "region": "MAPSEC_ROUTE_11",
+    "name_hint": "Hugo",
+    "script": "Route11_EventScript_Hugo",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_OLD_MAN_1"
+  },
+  {
+    "map": "Route11",
+    "region": "MAPSEC_ROUTE_11",
+    "name_hint": "Dillon",
+    "script": "Route11_EventScript_Dillon",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_YOUNGSTER"
+  },
+  {
+    "map": "Route11",
+    "region": "MAPSEC_ROUTE_11",
+    "name_hint": "Dave",
+    "script": "Route11_EventScript_Dave",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_YOUNGSTER"
+  },
+  {
+    "map": "Route11",
+    "region": "MAPSEC_ROUTE_11",
+    "name_hint": "Jasper",
+    "script": "Route11_EventScript_Jasper",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_OLD_MAN_1"
+  },
+  {
+    "map": "Route11",
+    "region": "MAPSEC_ROUTE_11",
+    "name_hint": "Darian",
+    "script": "Route11_EventScript_Darian",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_OLD_MAN_1"
+  },
+  {
+    "map": "Route11",
+    "region": "MAPSEC_ROUTE_11",
+    "name_hint": "Braxton",
+    "script": "Route11_EventScript_Braxton",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BALDING_MAN"
+  },
+  {
+    "map": "Route11",
+    "region": "MAPSEC_ROUTE_11",
+    "name_hint": "Yasu",
+    "script": "Route11_EventScript_Yasu",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_YOUNGSTER"
+  },
+  {
+    "map": "Route11",
+    "region": "MAPSEC_ROUTE_11",
+    "name_hint": "Dirk",
+    "script": "Route11_EventScript_Dirk",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_OLD_MAN_1"
+  },
+  {
+    "map": "Route11",
+    "region": "MAPSEC_ROUTE_11",
+    "name_hint": "Bernie",
+    "script": "Route11_EventScript_Bernie",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BALDING_MAN"
+  },
+  {
+    "map": "Route12",
+    "region": "MAPSEC_ROUTE_12",
+    "name_hint": "Ned",
+    "script": "Route12_EventScript_Ned",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_FISHER"
+  },
+  {
+    "map": "Route12",
+    "region": "MAPSEC_ROUTE_12",
+    "name_hint": "Chip",
+    "script": "Route12_EventScript_Chip",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_FISHER"
+  },
+  {
+    "map": "Route12",
+    "region": "MAPSEC_ROUTE_12",
+    "name_hint": "Hank",
+    "script": "Route12_EventScript_Hank",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_FISHER"
+  },
+  {
+    "map": "Route12",
+    "region": "MAPSEC_ROUTE_12",
+    "name_hint": "Elliot",
+    "script": "Route12_EventScript_Elliot",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_FISHER"
+  },
+  {
+    "map": "Route12",
+    "region": "MAPSEC_ROUTE_12",
+    "name_hint": "Luca",
+    "script": "Route12_EventScript_Luca",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKER"
+  },
+  {
+    "map": "Route12",
+    "region": "MAPSEC_ROUTE_12",
+    "name_hint": "Justin",
+    "script": "Route12_EventScript_Justin",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_CAMPER"
+  },
+  {
+    "map": "Route12",
+    "region": "MAPSEC_ROUTE_12",
+    "name_hint": "Andrew",
+    "script": "Route12_EventScript_Andrew",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_FISHER"
+  },
+  {
+    "map": "Route12",
+    "region": "MAPSEC_ROUTE_12",
+    "name_hint": "Gia",
+    "script": "Route12_EventScript_Gia",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BEAUTY"
+  },
+  {
+    "map": "Route12",
+    "region": "MAPSEC_ROUTE_12",
+    "name_hint": "Jes",
+    "script": "Route12_EventScript_Jes",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_MAN"
+  },
+  {
+    "map": "Route13",
+    "region": "MAPSEC_ROUTE_13",
+    "name_hint": "Alma",
+    "script": "Route13_EventScript_Alma",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_PICNICKER"
+  },
+  {
+    "map": "Route13",
+    "region": "MAPSEC_ROUTE_13",
+    "name_hint": "Sebastian",
+    "script": "Route13_EventScript_Sebastian",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKER"
+  },
+  {
+    "map": "Route13",
+    "region": "MAPSEC_ROUTE_13",
+    "name_hint": "Susie",
+    "script": "Route13_EventScript_Susie",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_PICNICKER"
+  },
+  {
+    "map": "Route13",
+    "region": "MAPSEC_ROUTE_13",
+    "name_hint": "Sheila",
+    "script": "Route13_EventScript_Sheila",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BEAUTY"
+  },
+  {
+    "map": "Route13",
+    "region": "MAPSEC_ROUTE_13",
+    "name_hint": "Lola",
+    "script": "Route13_EventScript_Lola",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BEAUTY"
+  },
+  {
+    "map": "Route13",
+    "region": "MAPSEC_ROUTE_13",
+    "name_hint": "Valerie",
+    "script": "Route13_EventScript_Valerie",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_PICNICKER"
+  },
+  {
+    "map": "Route13",
+    "region": "MAPSEC_ROUTE_13",
+    "name_hint": "Gwen",
+    "script": "Route13_EventScript_Gwen",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_PICNICKER"
+  },
+  {
+    "map": "Route13",
+    "region": "MAPSEC_ROUTE_13",
+    "name_hint": "Robert",
+    "script": "Route13_EventScript_Robert",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKER"
+  },
+  {
+    "map": "Route13",
+    "region": "MAPSEC_ROUTE_13",
+    "name_hint": "Perry",
+    "script": "Route13_EventScript_Perry",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKER"
+  },
+  {
+    "map": "Route13",
+    "region": "MAPSEC_ROUTE_13",
+    "name_hint": "Jared",
+    "script": "Route13_EventScript_Jared",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BIKER"
+  },
+  {
+    "map": "Route14",
+    "region": "MAPSEC_ROUTE_14",
+    "name_hint": "Gerald",
+    "script": "Route14_EventScript_Gerald",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BIKER"
+  },
+  {
+    "map": "Route14",
+    "region": "MAPSEC_ROUTE_14",
+    "name_hint": "Donald",
+    "script": "Route14_EventScript_Donald",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKER"
+  },
+  {
+    "map": "Route14",
+    "region": "MAPSEC_ROUTE_14",
+    "name_hint": "Beck",
+    "script": "Route14_EventScript_Beck",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKER"
+  },
+  {
+    "map": "Route14",
+    "region": "MAPSEC_ROUTE_14",
+    "name_hint": "Marlon",
+    "script": "Route14_EventScript_Marlon",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKER"
+  },
+  {
+    "map": "Route14",
+    "region": "MAPSEC_ROUTE_14",
+    "name_hint": "Isaac",
+    "script": "Route14_EventScript_Isaac",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BIKER"
+  },
+  {
+    "map": "Route14",
+    "region": "MAPSEC_ROUTE_14",
+    "name_hint": "Malik",
+    "script": "Route14_EventScript_Malik",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BIKER"
+  },
+  {
+    "map": "Route14",
+    "region": "MAPSEC_ROUTE_14",
+    "name_hint": "Mitch",
+    "script": "Route14_EventScript_Mitch",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKER"
+  },
+  {
+    "map": "Route14",
+    "region": "MAPSEC_ROUTE_14",
+    "name_hint": "Carter",
+    "script": "Route14_EventScript_Carter",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKER"
+  },
+  {
+    "map": "Route14",
+    "region": "MAPSEC_ROUTE_14",
+    "name_hint": "Lukas",
+    "script": "Route14_EventScript_Lukas",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BIKER"
+  },
+  {
+    "map": "Route14",
+    "region": "MAPSEC_ROUTE_14",
+    "name_hint": "Benny",
+    "script": "Route14_EventScript_Benny",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKER"
+  },
+  {
+    "map": "Route14",
+    "region": "MAPSEC_ROUTE_14",
+    "name_hint": "Jan",
+    "script": "Route14_EventScript_Jan",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_LITTLE_GIRL"
+  },
+  {
+    "map": "Route14",
+    "region": "MAPSEC_ROUTE_14",
+    "name_hint": "Kiri",
+    "script": "Route14_EventScript_Kiri",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_LITTLE_GIRL"
+  },
+  {
+    "map": "Route15",
+    "region": "MAPSEC_ROUTE_15",
+    "name_hint": "Yazmin",
+    "script": "Route15_EventScript_Yazmin",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_PICNICKER"
+  },
+  {
+    "map": "Route15",
+    "region": "MAPSEC_ROUTE_15",
+    "name_hint": "Edwin",
+    "script": "Route15_EventScript_Edwin",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKER"
+  },
+  {
+    "map": "Route15",
+    "region": "MAPSEC_ROUTE_15",
+    "name_hint": "Chester",
+    "script": "Route15_EventScript_Chester",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKER"
+  },
+  {
+    "map": "Route15",
+    "region": "MAPSEC_ROUTE_15",
+    "name_hint": "Kindra",
+    "script": "Route15_EventScript_Kindra",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_PICNICKER"
+  },
+  {
+    "map": "Route15",
+    "region": "MAPSEC_ROUTE_15",
+    "name_hint": "Olivia",
+    "script": "Route15_EventScript_Olivia",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BEAUTY"
+  },
+  {
+    "map": "Route15",
+    "region": "MAPSEC_ROUTE_15",
+    "name_hint": "Alex",
+    "script": "Route15_EventScript_Alex",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BIKER"
+  },
+  {
+    "map": "Route15",
+    "region": "MAPSEC_ROUTE_15",
+    "name_hint": "Ernest",
+    "script": "Route15_EventScript_Ernest",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BIKER"
+  },
+  {
+    "map": "Route15",
+    "region": "MAPSEC_ROUTE_15",
+    "name_hint": "Becky",
+    "script": "Route15_EventScript_Becky",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_PICNICKER"
+  },
+  {
+    "map": "Route15",
+    "region": "MAPSEC_ROUTE_15",
+    "name_hint": "Grace",
+    "script": "Route15_EventScript_Grace",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BEAUTY"
+  },
+  {
+    "map": "Route15",
+    "region": "MAPSEC_ROUTE_15",
+    "name_hint": "Celia",
+    "script": "Route15_EventScript_Celia",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_PICNICKER"
+  },
+  {
+    "map": "Route15",
+    "region": "MAPSEC_ROUTE_15",
+    "name_hint": "Ron",
+    "script": "Route15_EventScript_Ron",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BLACKBELT"
+  },
+  {
+    "map": "Route15",
+    "region": "MAPSEC_ROUTE_15",
+    "name_hint": "Mya",
+    "script": "Route15_EventScript_Mya",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BATTLE_GIRL"
+  },
+  {
+    "map": "Route16",
+    "region": "MAPSEC_ROUTE_16",
+    "name_hint": "Lao",
+    "script": "Route16_EventScript_Lao",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BIKER"
+  },
+  {
+    "map": "Route16",
+    "region": "MAPSEC_ROUTE_16",
+    "name_hint": "Koji",
+    "script": "Route16_EventScript_Koji",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BIKER"
+  },
+  {
+    "map": "Route16",
+    "region": "MAPSEC_ROUTE_16",
+    "name_hint": "Luke",
+    "script": "Route16_EventScript_Luke",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BIKER"
+  },
+  {
+    "map": "Route16",
+    "region": "MAPSEC_ROUTE_16",
+    "name_hint": "Ruben",
+    "script": "Route16_EventScript_Ruben",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BIKER"
+  },
+  {
+    "map": "Route16",
+    "region": "MAPSEC_ROUTE_16",
+    "name_hint": "Hideo",
+    "script": "Route16_EventScript_Hideo",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BIKER"
+  },
+  {
+    "map": "Route16",
+    "region": "MAPSEC_ROUTE_16",
+    "name_hint": "Camron",
+    "script": "Route16_EventScript_Camron",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BIKER"
+  },
+  {
+    "map": "Route16",
+    "region": "MAPSEC_ROUTE_16",
+    "name_hint": "Lea",
+    "script": "Route16_EventScript_Lea",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BEAUTY"
+  },
+  {
+    "map": "Route16",
+    "region": "MAPSEC_ROUTE_16",
+    "name_hint": "Jed",
+    "script": "Route16_EventScript_Jed",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_MAN"
+  },
+  {
+    "map": "Route17",
+    "region": "MAPSEC_ROUTE_17",
+    "name_hint": "Virgil",
+    "script": "Route17_EventScript_Virgil",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BIKER"
+  },
+  {
+    "map": "Route17",
+    "region": "MAPSEC_ROUTE_17",
+    "name_hint": "Isaiah",
+    "script": "Route17_EventScript_Isaiah",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BIKER"
+  },
+  {
+    "map": "Route17",
+    "region": "MAPSEC_ROUTE_17",
+    "name_hint": "Raul",
+    "script": "Route17_EventScript_Raul",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BIKER"
+  },
+  {
+    "map": "Route17",
+    "region": "MAPSEC_ROUTE_17",
+    "name_hint": "Nikolas",
+    "script": "Route17_EventScript_Nikolas",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BIKER"
+  },
+  {
+    "map": "Route17",
+    "region": "MAPSEC_ROUTE_17",
+    "name_hint": "Billy",
+    "script": "Route17_EventScript_Billy",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BIKER"
+  },
+  {
+    "map": "Route17",
+    "region": "MAPSEC_ROUTE_17",
+    "name_hint": "Jamal",
+    "script": "Route17_EventScript_Jamal",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BIKER"
+  },
+  {
+    "map": "Route17",
+    "region": "MAPSEC_ROUTE_17",
+    "name_hint": "Zeek",
+    "script": "Route17_EventScript_Zeek",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BIKER"
+  },
+  {
+    "map": "Route17",
+    "region": "MAPSEC_ROUTE_17",
+    "name_hint": "Corey",
+    "script": "Route17_EventScript_Corey",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BIKER"
+  },
+  {
+    "map": "Route17",
+    "region": "MAPSEC_ROUTE_17",
+    "name_hint": "William",
+    "script": "Route17_EventScript_William",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BIKER"
+  },
+  {
+    "map": "Route17",
+    "region": "MAPSEC_ROUTE_17",
+    "name_hint": "Jaxon",
+    "script": "Route17_EventScript_Jaxon",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BIKER"
+  },
+  {
+    "map": "Route18",
+    "region": "MAPSEC_ROUTE_18",
+    "name_hint": "Jacob",
+    "script": "Route18_EventScript_Jacob",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKER"
+  },
+  {
+    "map": "Route18",
+    "region": "MAPSEC_ROUTE_18",
+    "name_hint": "Ramiro",
+    "script": "Route18_EventScript_Ramiro",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKER"
+  },
+  {
+    "map": "Route18",
+    "region": "MAPSEC_ROUTE_18",
+    "name_hint": "Wilton",
+    "script": "Route18_EventScript_Wilton",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKER"
+  },
+  {
+    "map": "Route19",
+    "region": "MAPSEC_ROUTE_19",
+    "name_hint": "Reece",
+    "script": "Route19_EventScript_Reece",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SWIMMER_M_LAND"
+  },
+  {
+    "map": "Route19",
+    "region": "MAPSEC_ROUTE_19",
+    "name_hint": "Richard",
+    "script": "Route19_EventScript_Richard",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SWIMMER_M_LAND"
+  },
+  {
+    "map": "Route19",
+    "region": "MAPSEC_ROUTE_19",
+    "name_hint": "Tony",
+    "script": "Route19_EventScript_Tony",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SWIMMER_M_WATER"
+  },
+  {
+    "map": "Route19",
+    "region": "MAPSEC_ROUTE_19",
+    "name_hint": "Matthew",
+    "script": "Route19_EventScript_Matthew",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SWIMMER_M_WATER"
+  },
+  {
+    "map": "Route19",
+    "region": "MAPSEC_ROUTE_19",
+    "name_hint": "Douglas",
+    "script": "Route19_EventScript_Douglas",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SWIMMER_M_WATER"
+  },
+  {
+    "map": "Route19",
+    "region": "MAPSEC_ROUTE_19",
+    "name_hint": "David",
+    "script": "Route19_EventScript_David",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SWIMMER_M_WATER"
+  },
+  {
+    "map": "Route19",
+    "region": "MAPSEC_ROUTE_19",
+    "name_hint": "Axle",
+    "script": "Route19_EventScript_Axle",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SWIMMER_M_WATER"
+  },
+  {
+    "map": "Route19",
+    "region": "MAPSEC_ROUTE_19",
+    "name_hint": "Alice",
+    "script": "Route19_EventScript_Alice",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SWIMMER_F_WATER"
+  },
+  {
+    "map": "Route19",
+    "region": "MAPSEC_ROUTE_19",
+    "name_hint": "Connie",
+    "script": "Route19_EventScript_Connie",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SWIMMER_F_WATER"
+  },
+  {
+    "map": "Route19",
+    "region": "MAPSEC_ROUTE_19",
+    "name_hint": "Anya",
+    "script": "Route19_EventScript_Anya",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SWIMMER_F_WATER"
+  },
+  {
+    "map": "Route19",
+    "region": "MAPSEC_ROUTE_19",
+    "name_hint": "Lia",
+    "script": "Route19_EventScript_Lia",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SWIMMER_F_WATER"
+  },
+  {
+    "map": "Route19",
+    "region": "MAPSEC_ROUTE_19",
+    "name_hint": "Luc",
+    "script": "Route19_EventScript_Luc",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_TUBER_M_WATER"
+  },
+  {
+    "map": "Route20",
+    "region": "MAPSEC_ROUTE_20",
+    "name_hint": "Melissa",
+    "script": "Route20_EventScript_Melissa",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SWIMMER_F_WATER"
+  },
+  {
+    "map": "Route20",
+    "region": "MAPSEC_ROUTE_20",
+    "name_hint": "Missy",
+    "script": "Route20_EventScript_Missy",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_PICNICKER"
+  },
+  {
+    "map": "Route20",
+    "region": "MAPSEC_ROUTE_20",
+    "name_hint": "Nora",
+    "script": "Route20_EventScript_Nora",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SWIMMER_F_WATER"
+  },
+  {
+    "map": "Route20",
+    "region": "MAPSEC_ROUTE_20",
+    "name_hint": "Roger",
+    "script": "Route20_EventScript_Roger",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKER"
+  },
+  {
+    "map": "Route20",
+    "region": "MAPSEC_ROUTE_20",
+    "name_hint": "Dean",
+    "script": "Route20_EventScript_Dean",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SWIMMER_M_WATER"
+  },
+  {
+    "map": "Route20",
+    "region": "MAPSEC_ROUTE_20",
+    "name_hint": "Irene",
+    "script": "Route20_EventScript_Irene",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_PICNICKER"
+  },
+  {
+    "map": "Route20",
+    "region": "MAPSEC_ROUTE_20",
+    "name_hint": "Barry",
+    "script": "Route20_EventScript_Barry",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SWIMMER_M_WATER"
+  },
+  {
+    "map": "Route20",
+    "region": "MAPSEC_ROUTE_20",
+    "name_hint": "Darrin",
+    "script": "Route20_EventScript_Darrin",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SWIMMER_M_WATER"
+  },
+  {
+    "map": "Route20",
+    "region": "MAPSEC_ROUTE_20",
+    "name_hint": "Shirley",
+    "script": "Route20_EventScript_Shirley",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SWIMMER_F_WATER"
+  },
+  {
+    "map": "Route20",
+    "region": "MAPSEC_ROUTE_20",
+    "name_hint": "Tiffany",
+    "script": "Route20_EventScript_Tiffany",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SWIMMER_F_WATER"
+  },
+  {
+    "map": "Route21_North",
+    "region": "MAPSEC_ROUTE_21",
+    "name_hint": "Ronald",
+    "script": "Route21_North_EventScript_Ronald",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_FISHER"
+  },
+  {
+    "map": "Route21_North",
+    "region": "MAPSEC_ROUTE_21",
+    "name_hint": "Wade",
+    "script": "Route21_North_EventScript_Wade",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_FISHER"
+  },
+  {
+    "map": "Route21_North",
+    "region": "MAPSEC_ROUTE_21",
+    "name_hint": "Spencer",
+    "script": "Route21_North_EventScript_Spencer",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SWIMMER_M_WATER"
+  },
+  {
+    "map": "Route21_North",
+    "region": "MAPSEC_ROUTE_21",
+    "name_hint": "Lil",
+    "script": "Route21_North_EventScript_Lil",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SWIMMER_F_WATER"
+  },
+  {
+    "map": "Route21_North",
+    "region": "MAPSEC_ROUTE_21",
+    "name_hint": "Ian",
+    "script": "Route21_North_EventScript_Ian",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_TUBER_M_WATER"
+  },
+  {
+    "map": "Route21_South",
+    "region": "MAPSEC_ROUTE_21",
+    "name_hint": "Claude",
+    "script": "Route21_South_EventScript_Claude",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_FISHER"
+  },
+  {
+    "map": "Route21_South",
+    "region": "MAPSEC_ROUTE_21",
+    "name_hint": "Nolan",
+    "script": "Route21_South_EventScript_Nolan",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_FISHER"
+  },
+  {
+    "map": "Route21_South",
+    "region": "MAPSEC_ROUTE_21",
+    "name_hint": "Jack",
+    "script": "Route21_South_EventScript_Jack",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SWIMMER_M_WATER"
+  },
+  {
+    "map": "Route21_South",
+    "region": "MAPSEC_ROUTE_21",
+    "name_hint": "Jerome",
+    "script": "Route21_South_EventScript_Jerome",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SWIMMER_M_WATER"
+  },
+  {
+    "map": "Route21_South",
+    "region": "MAPSEC_ROUTE_21",
+    "name_hint": "Roland",
+    "script": "Route21_South_EventScript_Roland",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SWIMMER_M_WATER"
+  },
+  {
+    "map": "Route24",
+    "region": "MAPSEC_ROUTE_24",
+    "name_hint": "Ethan",
+    "script": "Route24_EventScript_Ethan",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_CAMPER"
+  },
+  {
+    "map": "Route24",
+    "region": "MAPSEC_ROUTE_24",
+    "name_hint": "Reli",
+    "script": "Route24_EventScript_Reli",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_LASS"
+  },
+  {
+    "map": "Route24",
+    "region": "MAPSEC_ROUTE_24",
+    "name_hint": "Timmy",
+    "script": "Route24_EventScript_Timmy",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_YOUNGSTER"
+  },
+  {
+    "map": "Route24",
+    "region": "MAPSEC_ROUTE_24",
+    "name_hint": "Ali",
+    "script": "Route24_EventScript_Ali",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_LASS"
+  },
+  {
+    "map": "Route24",
+    "region": "MAPSEC_ROUTE_24",
+    "name_hint": "Cale",
+    "script": "Route24_EventScript_Cale",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BUG_CATCHER"
+  },
+  {
+    "map": "Route24",
+    "region": "MAPSEC_ROUTE_24",
+    "name_hint": "Shane",
+    "script": "Route24_EventScript_Shane",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_CAMPER"
+  },
+  {
+    "map": "Route25",
+    "region": "MAPSEC_ROUTE_25",
+    "name_hint": "Franklin",
+    "script": "Route25_EventScript_Franklin",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_HIKER"
+  },
+  {
+    "map": "Route25",
+    "region": "MAPSEC_ROUTE_25",
+    "name_hint": "Joey",
+    "script": "Route25_EventScript_Joey",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_YOUNGSTER"
+  },
+  {
+    "map": "Route25",
+    "region": "MAPSEC_ROUTE_25",
+    "name_hint": "Wayne",
+    "script": "Route25_EventScript_Wayne",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_HIKER"
+  },
+  {
+    "map": "Route25",
+    "region": "MAPSEC_ROUTE_25",
+    "name_hint": "Dan",
+    "script": "Route25_EventScript_Dan",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_YOUNGSTER"
+  },
+  {
+    "map": "Route25",
+    "region": "MAPSEC_ROUTE_25",
+    "name_hint": "Kelsey",
+    "script": "Route25_EventScript_Kelsey",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_PICNICKER"
+  },
+  {
+    "map": "Route25",
+    "region": "MAPSEC_ROUTE_25",
+    "name_hint": "Nob",
+    "script": "Route25_EventScript_Nob",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_HIKER"
+  },
+  {
+    "map": "Route25",
+    "region": "MAPSEC_ROUTE_25",
+    "name_hint": "Flint",
+    "script": "Route25_EventScript_Flint",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_CAMPER"
+  },
+  {
+    "map": "Route25",
+    "region": "MAPSEC_ROUTE_25",
+    "name_hint": "Chad",
+    "script": "Route25_EventScript_Chad",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_YOUNGSTER"
+  },
+  {
+    "map": "Route25",
+    "region": "MAPSEC_ROUTE_25",
+    "name_hint": "Haley",
+    "script": "Route25_EventScript_Haley",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_LASS"
+  },
+  {
+    "map": "Route3",
+    "region": "MAPSEC_ROUTE_3",
+    "name_hint": "Robin",
+    "script": "Route3_EventScript_Robin",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_LASS"
+  },
+  {
+    "map": "Route3",
+    "region": "MAPSEC_ROUTE_3",
+    "name_hint": "James",
+    "script": "Route3_EventScript_James",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BUG_CATCHER"
+  },
+  {
+    "map": "Route3",
+    "region": "MAPSEC_ROUTE_3",
+    "name_hint": "Sally",
+    "script": "Route3_EventScript_Sally",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_LASS"
+  },
+  {
+    "map": "Route3",
+    "region": "MAPSEC_ROUTE_3",
+    "name_hint": "Greg",
+    "script": "Route3_EventScript_Greg",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BUG_CATCHER"
+  },
+  {
+    "map": "Route3",
+    "region": "MAPSEC_ROUTE_3",
+    "name_hint": "Calvin",
+    "script": "Route3_EventScript_Calvin",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_YOUNGSTER"
+  },
+  {
+    "map": "Route3",
+    "region": "MAPSEC_ROUTE_3",
+    "name_hint": "Janice",
+    "script": "Route3_EventScript_Janice",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_LASS"
+  },
+  {
+    "map": "Route3",
+    "region": "MAPSEC_ROUTE_3",
+    "name_hint": "Colton",
+    "script": "Route3_EventScript_Colton",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BUG_CATCHER"
+  },
+  {
+    "map": "Route3",
+    "region": "MAPSEC_ROUTE_3",
+    "name_hint": "Ben",
+    "script": "Route3_EventScript_Ben",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_YOUNGSTER"
+  },
+  {
+    "map": "Route4",
+    "region": "MAPSEC_ROUTE_4",
+    "name_hint": "Crissy",
+    "script": "Route4_EventScript_Crissy",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_LASS"
+  },
+  {
+    "map": "Route6",
+    "region": "MAPSEC_ROUTE_6",
+    "name_hint": "Keigo",
+    "script": "Route6_EventScript_Keigo",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BUG_CATCHER"
+  },
+  {
+    "map": "Route6",
+    "region": "MAPSEC_ROUTE_6",
+    "name_hint": "Ricky",
+    "script": "Route6_EventScript_Ricky",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_CAMPER"
+  },
+  {
+    "map": "Route6",
+    "region": "MAPSEC_ROUTE_6",
+    "name_hint": "Nancy",
+    "script": "Route6_EventScript_Nancy",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_PICNICKER"
+  },
+  {
+    "map": "Route6",
+    "region": "MAPSEC_ROUTE_6",
+    "name_hint": "Elijah",
+    "script": "Route6_EventScript_Elijah",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BUG_CATCHER"
+  },
+  {
+    "map": "Route6",
+    "region": "MAPSEC_ROUTE_6",
+    "name_hint": "Isabelle",
+    "script": "Route6_EventScript_Isabelle",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_PICNICKER"
+  },
+  {
+    "map": "Route6",
+    "region": "MAPSEC_ROUTE_6",
+    "name_hint": "Jeff",
+    "script": "Route6_EventScript_Jeff",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_CAMPER"
+  },
+  {
+    "map": "Route8",
+    "region": "MAPSEC_ROUTE_8",
+    "name_hint": "Julia",
+    "script": "Route8_EventScript_Julia",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_LASS"
+  },
+  {
+    "map": "Route8",
+    "region": "MAPSEC_ROUTE_8",
+    "name_hint": "Rich",
+    "script": "Route8_EventScript_Rich",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_OLD_MAN_1"
+  },
+  {
+    "map": "Route8",
+    "region": "MAPSEC_ROUTE_8",
+    "name_hint": "Glenn",
+    "script": "Route8_EventScript_Glenn",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SCIENTIST"
+  },
+  {
+    "map": "Route8",
+    "region": "MAPSEC_ROUTE_8",
+    "name_hint": "Paige",
+    "script": "Route8_EventScript_Paige",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_LASS"
+  },
+  {
+    "map": "Route8",
+    "region": "MAPSEC_ROUTE_8",
+    "name_hint": "Leslie",
+    "script": "Route8_EventScript_Leslie",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SCIENTIST"
+  },
+  {
+    "map": "Route8",
+    "region": "MAPSEC_ROUTE_8",
+    "name_hint": "Andrea",
+    "script": "Route8_EventScript_Andrea",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_LASS"
+  },
+  {
+    "map": "Route8",
+    "region": "MAPSEC_ROUTE_8",
+    "name_hint": "Megan",
+    "script": "Route8_EventScript_Megan",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_LASS"
+  },
+  {
+    "map": "Route8",
+    "region": "MAPSEC_ROUTE_8",
+    "name_hint": "Stan",
+    "script": "Route8_EventScript_Stan",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_OLD_MAN_1"
+  },
+  {
+    "map": "Route8",
+    "region": "MAPSEC_ROUTE_8",
+    "name_hint": "Aidan",
+    "script": "Route8_EventScript_Aidan",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SCIENTIST"
+  },
+  {
+    "map": "Route8",
+    "region": "MAPSEC_ROUTE_8",
+    "name_hint": "Eli",
+    "script": "Route8_EventScript_Eli",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_LITTLE_GIRL"
+  },
+  {
+    "map": "Route8",
+    "region": "MAPSEC_ROUTE_8",
+    "name_hint": "Anne",
+    "script": "Route8_EventScript_Anne",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_LITTLE_GIRL"
+  },
+  {
+    "map": "Route8",
+    "region": "MAPSEC_ROUTE_8",
+    "name_hint": "Ricardo",
+    "script": "Route8_EventScript_Ricardo",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BIKER"
+  },
+  {
+    "map": "Route8",
+    "region": "MAPSEC_ROUTE_8",
+    "name_hint": "Jaren",
+    "script": "Route8_EventScript_Jaren",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BIKER"
+  },
+  {
+    "map": "Route9",
+    "region": "MAPSEC_ROUTE_9",
+    "name_hint": "Alicia",
+    "script": "Route9_EventScript_Alicia",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_PICNICKER"
+  },
+  {
+    "map": "Route9",
+    "region": "MAPSEC_ROUTE_9",
+    "name_hint": "Jeremy",
+    "script": "Route9_EventScript_Jeremy",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_HIKER"
+  },
+  {
+    "map": "Route9",
+    "region": "MAPSEC_ROUTE_9",
+    "name_hint": "Alan",
+    "script": "Route9_EventScript_Alan",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_HIKER"
+  },
+  {
+    "map": "Route9",
+    "region": "MAPSEC_ROUTE_9",
+    "name_hint": "Chris",
+    "script": "Route9_EventScript_Chris",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_CAMPER"
+  },
+  {
+    "map": "Route9",
+    "region": "MAPSEC_ROUTE_9",
+    "name_hint": "Brent",
+    "script": "Route9_EventScript_Brent",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BUG_CATCHER"
+  },
+  {
+    "map": "Route9",
+    "region": "MAPSEC_ROUTE_9",
+    "name_hint": "Conner",
+    "script": "Route9_EventScript_Conner",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BUG_CATCHER"
+  },
+  {
+    "map": "Route9",
+    "region": "MAPSEC_ROUTE_9",
+    "name_hint": "Brice",
+    "script": "Route9_EventScript_Brice",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_HIKER"
+  },
+  {
+    "map": "Route9",
+    "region": "MAPSEC_ROUTE_9",
+    "name_hint": "Caitlin",
+    "script": "Route9_EventScript_Caitlin",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_PICNICKER"
+  },
+  {
+    "map": "Route9",
+    "region": "MAPSEC_ROUTE_9",
+    "name_hint": "Drew",
+    "script": "Route9_EventScript_Drew",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_CAMPER"
+  },
+  {
+    "map": "SSAnne_1F_Room2",
+    "region": "MAPSEC_S_S_ANNE",
+    "name_hint": "Ann",
+    "script": "SSAnne_1F_Room2_EventScript_Ann",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_LASS"
+  },
+  {
+    "map": "SSAnne_1F_Room2",
+    "region": "MAPSEC_S_S_ANNE",
+    "name_hint": "Tyler",
+    "script": "SSAnne_1F_Room2_EventScript_Tyler",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_YOUNGSTER"
+  },
+  {
+    "map": "SSAnne_1F_Room5",
+    "region": "MAPSEC_S_S_ANNE",
+    "name_hint": "Arthur",
+    "script": "SSAnne_1F_Room5_EventScript_Arthur",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_GENTLEMAN"
+  },
+  {
+    "map": "SSAnne_1F_Room7",
+    "region": "MAPSEC_S_S_ANNE",
+    "name_hint": "Thomas",
+    "script": "SSAnne_1F_Room7_EventScript_Thomas",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_GENTLEMAN"
+  },
+  {
+    "map": "SSAnne_2F_Room2",
+    "region": "MAPSEC_S_S_ANNE",
+    "name_hint": "Dale",
+    "script": "SSAnne_2F_Room2_EventScript_Dale",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_FISHER"
+  },
+  {
+    "map": "SSAnne_2F_Room2",
+    "region": "MAPSEC_S_S_ANNE",
+    "name_hint": "Brooks",
+    "script": "SSAnne_2F_Room2_EventScript_Brooks",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_GENTLEMAN"
+  },
+  {
+    "map": "SSAnne_2F_Room4",
+    "region": "MAPSEC_S_S_ANNE",
+    "name_hint": "Lamar",
+    "script": "SSAnne_2F_Room4_EventScript_Lamar",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_GENTLEMAN"
+  },
+  {
+    "map": "SSAnne_2F_Room4",
+    "region": "MAPSEC_S_S_ANNE",
+    "name_hint": "Dawn",
+    "script": "SSAnne_2F_Room4_EventScript_Dawn",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_LASS"
+  },
+  {
+    "map": "SSAnne_B1F_Room1",
+    "region": "MAPSEC_S_S_ANNE",
+    "name_hint": "Barny",
+    "script": "SSAnne_B1F_Room1_EventScript_Barny",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_FISHER"
+  },
+  {
+    "map": "SSAnne_B1F_Room1",
+    "region": "MAPSEC_S_S_ANNE",
+    "name_hint": "Phillip",
+    "script": "SSAnne_B1F_Room1_EventScript_Phillip",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SAILOR"
+  },
+  {
+    "map": "SSAnne_B1F_Room2",
+    "region": "MAPSEC_S_S_ANNE",
+    "name_hint": "Huey",
+    "script": "SSAnne_B1F_Room2_EventScript_Huey",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SAILOR"
+  },
+  {
+    "map": "SSAnne_B1F_Room3",
+    "region": "MAPSEC_S_S_ANNE",
+    "name_hint": "Dylan",
+    "script": "SSAnne_B1F_Room3_EventScript_Dylan",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SAILOR"
+  },
+  {
+    "map": "SSAnne_B1F_Room4",
+    "region": "MAPSEC_S_S_ANNE",
+    "name_hint": "Duncan",
+    "script": "SSAnne_B1F_Room4_EventScript_Duncan",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SAILOR"
+  },
+  {
+    "map": "SSAnne_B1F_Room4",
+    "region": "MAPSEC_S_S_ANNE",
+    "name_hint": "Leonard",
+    "script": "SSAnne_B1F_Room4_EventScript_Leonard",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SAILOR"
+  },
+  {
+    "map": "SSAnne_Deck",
+    "region": "MAPSEC_S_S_ANNE",
+    "name_hint": "Trevor",
+    "script": "SSAnne_Deck_EventScript_Trevor",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SAILOR"
+  },
+  {
+    "map": "SSAnne_Deck",
+    "region": "MAPSEC_S_S_ANNE",
+    "name_hint": "Edmond",
+    "script": "SSAnne_Deck_EventScript_Edmond",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SAILOR"
+  },
+  {
+    "map": "SaffronCity_Dojo",
+    "region": "MAPSEC_SAFFRON_CITY",
+    "name_hint": "Hitoshi",
+    "script": "SaffronCity_Dojo_EventScript_Hitoshi",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BLACKBELT"
+  },
+  {
+    "map": "SaffronCity_Dojo",
+    "region": "MAPSEC_SAFFRON_CITY",
+    "name_hint": "Hideki",
+    "script": "SaffronCity_Dojo_EventScript_Hideki",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BLACKBELT"
+  },
+  {
+    "map": "SaffronCity_Dojo",
+    "region": "MAPSEC_SAFFRON_CITY",
+    "name_hint": "Aaron",
+    "script": "SaffronCity_Dojo_EventScript_Aaron",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BLACKBELT"
+  },
+  {
+    "map": "SaffronCity_Dojo",
+    "region": "MAPSEC_SAFFRON_CITY",
+    "name_hint": "Mike",
+    "script": "SaffronCity_Dojo_EventScript_Mike",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BLACKBELT"
+  },
+  {
+    "map": "SaffronCity_Dojo",
+    "region": "MAPSEC_SAFFRON_CITY",
+    "name_hint": "MasterKoichi",
+    "script": "SaffronCity_Dojo_EventScript_MasterKoichi",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BLACKBELT"
+  },
+  {
+    "map": "SaffronCity_Gym",
+    "region": "MAPSEC_SAFFRON_CITY",
+    "name_hint": "Cameron",
+    "script": "SaffronCity_Gym_EventScript_Cameron",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_COOLTRAINER_M"
+  },
+  {
+    "map": "SaffronCity_Gym",
+    "region": "MAPSEC_SAFFRON_CITY",
+    "name_hint": "Johan",
+    "script": "SaffronCity_Gym_EventScript_Johan",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_COOLTRAINER_M"
+  },
+  {
+    "map": "SaffronCity_Gym",
+    "region": "MAPSEC_SAFFRON_CITY",
+    "name_hint": "Preston",
+    "script": "SaffronCity_Gym_EventScript_Preston",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_COOLTRAINER_M"
+  },
+  {
+    "map": "SaffronCity_Gym",
+    "region": "MAPSEC_SAFFRON_CITY",
+    "name_hint": "Amanda",
+    "script": "SaffronCity_Gym_EventScript_Amanda",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_CHANNELER"
+  },
+  {
+    "map": "SaffronCity_Gym",
+    "region": "MAPSEC_SAFFRON_CITY",
+    "name_hint": "Stacy",
+    "script": "SaffronCity_Gym_EventScript_Stacy",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_CHANNELER"
+  },
+  {
+    "map": "SaffronCity_Gym",
+    "region": "MAPSEC_SAFFRON_CITY",
+    "name_hint": "Tasha",
+    "script": "SaffronCity_Gym_EventScript_Tasha",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_CHANNELER"
+  },
+  {
+    "map": "SaffronCity_Gym",
+    "region": "MAPSEC_SAFFRON_CITY",
+    "name_hint": "Tyron",
+    "script": "SaffronCity_Gym_EventScript_Tyron",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_COOLTRAINER_M"
+  },
+  {
+    "map": "SeafoamIslands_1F",
+    "region": "MAPSEC_SEAFOAM_ISLANDS",
+    "name_hint": "EventScript_StrengthBoulder",
+    "script": "EventScript_StrengthBoulder",
+    "trainer_type": "FLAG_HIDE_SEAFOAM_B1F_BOULDER_1",
+    "graphics_id": "OBJ_EVENT_GFX_PUSHABLE_BOULDER"
+  },
+  {
+    "map": "SeafoamIslands_1F",
+    "region": "MAPSEC_SEAFOAM_ISLANDS",
+    "name_hint": "EventScript_StrengthBoulder",
+    "script": "EventScript_StrengthBoulder",
+    "trainer_type": "FLAG_HIDE_SEAFOAM_B1F_BOULDER_2",
+    "graphics_id": "OBJ_EVENT_GFX_PUSHABLE_BOULDER"
+  },
+  {
+    "map": "SeafoamIslands_B1F",
+    "region": "MAPSEC_SEAFOAM_ISLANDS",
+    "name_hint": "EventScript_StrengthBoulder",
+    "script": "EventScript_StrengthBoulder",
+    "trainer_type": "FLAG_HIDE_SEAFOAM_B2F_BOULDER_1",
+    "graphics_id": "OBJ_EVENT_GFX_PUSHABLE_BOULDER"
+  },
+  {
+    "map": "SeafoamIslands_B1F",
+    "region": "MAPSEC_SEAFOAM_ISLANDS",
+    "name_hint": "EventScript_StrengthBoulder",
+    "script": "EventScript_StrengthBoulder",
+    "trainer_type": "FLAG_HIDE_SEAFOAM_B2F_BOULDER_2",
+    "graphics_id": "OBJ_EVENT_GFX_PUSHABLE_BOULDER"
+  },
+  {
+    "map": "SeafoamIslands_B2F",
+    "region": "MAPSEC_SEAFOAM_ISLANDS",
+    "name_hint": "EventScript_StrengthBoulder",
+    "script": "EventScript_StrengthBoulder",
+    "trainer_type": "FLAG_HIDE_SEAFOAM_B3F_BOULDER_1",
+    "graphics_id": "OBJ_EVENT_GFX_PUSHABLE_BOULDER"
+  },
+  {
+    "map": "SeafoamIslands_B2F",
+    "region": "MAPSEC_SEAFOAM_ISLANDS",
+    "name_hint": "EventScript_StrengthBoulder",
+    "script": "EventScript_StrengthBoulder",
+    "trainer_type": "FLAG_HIDE_SEAFOAM_B3F_BOULDER_2",
+    "graphics_id": "OBJ_EVENT_GFX_PUSHABLE_BOULDER"
+  },
+  {
+    "map": "SeafoamIslands_B3F",
+    "region": "MAPSEC_SEAFOAM_ISLANDS",
+    "name_hint": "EventScript_StrengthBoulder",
+    "script": "EventScript_StrengthBoulder",
+    "trainer_type": "FLAG_HIDE_SEAFOAM_B4F_BOULDER_2",
+    "graphics_id": "OBJ_EVENT_GFX_PUSHABLE_BOULDER"
+  },
+  {
+    "map": "SeafoamIslands_B3F",
+    "region": "MAPSEC_SEAFOAM_ISLANDS",
+    "name_hint": "EventScript_StrengthBoulder",
+    "script": "EventScript_StrengthBoulder",
+    "trainer_type": "FLAG_HIDE_SEAFOAM_B4F_BOULDER_1",
+    "graphics_id": "OBJ_EVENT_GFX_PUSHABLE_BOULDER"
+  },
+  {
+    "map": "SevenIsland_SevaultCanyon",
+    "region": "MAPSEC_SEVAULT_CANYON",
+    "name_hint": "Cyndy",
+    "script": "SevenIsland_SevaultCanyon_EventScript_Cyndy",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BATTLE_GIRL"
+  },
+  {
+    "map": "SevenIsland_SevaultCanyon",
+    "region": "MAPSEC_SEVAULT_CANYON",
+    "name_hint": "Evan",
+    "script": "SevenIsland_SevaultCanyon_EventScript_Evan",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_MAN"
+  },
+  {
+    "map": "SevenIsland_SevaultCanyon",
+    "region": "MAPSEC_SEVAULT_CANYON",
+    "name_hint": "Jackson",
+    "script": "SevenIsland_SevaultCanyon_EventScript_Jackson",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_CAMPER"
+  },
+  {
+    "map": "SevenIsland_SevaultCanyon",
+    "region": "MAPSEC_SEVAULT_CANYON",
+    "name_hint": "Katelyn",
+    "script": "SevenIsland_SevaultCanyon_EventScript_Katelyn",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_PICNICKER"
+  },
+  {
+    "map": "SevenIsland_SevaultCanyon",
+    "region": "MAPSEC_SEVAULT_CANYON",
+    "name_hint": "Leroy",
+    "script": "SevenIsland_SevaultCanyon_EventScript_Leroy",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_COOLTRAINER_M"
+  },
+  {
+    "map": "SevenIsland_SevaultCanyon",
+    "region": "MAPSEC_SEVAULT_CANYON",
+    "name_hint": "Michelle",
+    "script": "SevenIsland_SevaultCanyon_EventScript_Michelle",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_COOLTRAINER_F"
+  },
+  {
+    "map": "SevenIsland_SevaultCanyon",
+    "region": "MAPSEC_SEVAULT_CANYON",
+    "name_hint": "Lex",
+    "script": "SevenIsland_SevaultCanyon_EventScript_Lex",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_COOLTRAINER_M"
+  },
+  {
+    "map": "SevenIsland_SevaultCanyon",
+    "region": "MAPSEC_SEVAULT_CANYON",
+    "name_hint": "Nya",
+    "script": "SevenIsland_SevaultCanyon_EventScript_Nya",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_COOLTRAINER_F"
+  },
+  {
+    "map": "SevenIsland_SevaultCanyon_Entrance",
+    "region": "MAPSEC_CANYON_ENTRANCE",
+    "name_hint": "Miah",
+    "script": "SevenIsland_SevaultCanyon_Entrance_EventScript_Miah",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_WOMAN_2"
+  },
+  {
+    "map": "SevenIsland_SevaultCanyon_Entrance",
+    "region": "MAPSEC_CANYON_ENTRANCE",
+    "name_hint": "Eve",
+    "script": "SevenIsland_SevaultCanyon_Entrance_EventScript_Eve",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BEAUTY"
+  },
+  {
+    "map": "SevenIsland_SevaultCanyon_Entrance",
+    "region": "MAPSEC_CANYON_ENTRANCE",
+    "name_hint": "Jon",
+    "script": "SevenIsland_SevaultCanyon_Entrance_EventScript_Jon",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_MAN"
+  },
+  {
+    "map": "SevenIsland_SevaultCanyon_Entrance",
+    "region": "MAPSEC_CANYON_ENTRANCE",
+    "name_hint": "Nicolas",
+    "script": "SevenIsland_SevaultCanyon_Entrance_EventScript_Nicolas",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_CAMPER"
+  },
+  {
+    "map": "SevenIsland_SevaultCanyon_Entrance",
+    "region": "MAPSEC_CANYON_ENTRANCE",
+    "name_hint": "Madeline",
+    "script": "SevenIsland_SevaultCanyon_Entrance_EventScript_Madeline",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_PICNICKER"
+  },
+  {
+    "map": "SevenIsland_SevaultCanyon_Entrance",
+    "region": "MAPSEC_CANYON_ENTRANCE",
+    "name_hint": "Mason",
+    "script": "SevenIsland_SevaultCanyon_Entrance_EventScript_Mason",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKER"
+  },
+  {
+    "map": "SevenIsland_TanobyRuins",
+    "region": "MAPSEC_TANOBY_RUINS",
+    "name_hint": "Brandon",
+    "script": "SevenIsland_TanobyRuins_EventScript_Brandon",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_HIKER"
+  },
+  {
+    "map": "SevenIsland_TanobyRuins",
+    "region": "MAPSEC_TANOBY_RUINS",
+    "name_hint": "Benjamin",
+    "script": "SevenIsland_TanobyRuins_EventScript_Benjamin",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_HIKER"
+  },
+  {
+    "map": "SevenIsland_TanobyRuins",
+    "region": "MAPSEC_TANOBY_RUINS",
+    "name_hint": "Edna",
+    "script": "SevenIsland_TanobyRuins_EventScript_Edna",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_LASS"
+  },
+  {
+    "map": "SevenIsland_TanobyRuins",
+    "region": "MAPSEC_TANOBY_RUINS",
+    "name_hint": "Clifford",
+    "script": "SevenIsland_TanobyRuins_EventScript_Clifford",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_GENTLEMAN"
+  },
+  {
+    "map": "SevenIsland_TrainerTower",
+    "region": "MAPSEC_TRAINER_TOWER",
+    "name_hint": "Dario",
+    "script": "SevenIsland_TrainerTower_EventScript_Dario",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BOY"
+  },
+  {
+    "map": "SevenIsland_TrainerTower",
+    "region": "MAPSEC_TRAINER_TOWER",
+    "name_hint": "Rodette",
+    "script": "SevenIsland_TrainerTower_EventScript_Rodette",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_WOMAN_1"
+  },
+  {
+    "map": "SilphCo_10F",
+    "region": "MAPSEC_SILPH_CO",
+    "name_hint": "Travis",
+    "script": "SilphCo_10F_EventScript_Travis",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SCIENTIST"
+  },
+  {
+    "map": "SilphCo_10F",
+    "region": "MAPSEC_SILPH_CO",
+    "name_hint": "Grunt",
+    "script": "SilphCo_10F_EventScript_Grunt",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKET_M"
+  },
+  {
+    "map": "SilphCo_11F",
+    "region": "MAPSEC_SILPH_CO",
+    "name_hint": "Grunt1",
+    "script": "SilphCo_11F_EventScript_Grunt1",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKET_M"
+  },
+  {
+    "map": "SilphCo_11F",
+    "region": "MAPSEC_SILPH_CO",
+    "name_hint": "Grunt2",
+    "script": "SilphCo_11F_EventScript_Grunt2",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKET_M"
+  },
+  {
+    "map": "SilphCo_2F",
+    "region": "MAPSEC_SILPH_CO",
+    "name_hint": "Grunt2",
+    "script": "SilphCo_2F_EventScript_Grunt2",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKET_M"
+  },
+  {
+    "map": "SilphCo_2F",
+    "region": "MAPSEC_SILPH_CO",
+    "name_hint": "Jerry",
+    "script": "SilphCo_2F_EventScript_Jerry",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SCIENTIST"
+  },
+  {
+    "map": "SilphCo_2F",
+    "region": "MAPSEC_SILPH_CO",
+    "name_hint": "Grunt1",
+    "script": "SilphCo_2F_EventScript_Grunt1",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKET_M"
+  },
+  {
+    "map": "SilphCo_2F",
+    "region": "MAPSEC_SILPH_CO",
+    "name_hint": "Connor",
+    "script": "SilphCo_2F_EventScript_Connor",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SCIENTIST"
+  },
+  {
+    "map": "SilphCo_3F",
+    "region": "MAPSEC_SILPH_CO",
+    "name_hint": "Grunt",
+    "script": "SilphCo_3F_EventScript_Grunt",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKET_M"
+  },
+  {
+    "map": "SilphCo_3F",
+    "region": "MAPSEC_SILPH_CO",
+    "name_hint": "Jose",
+    "script": "SilphCo_3F_EventScript_Jose",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SCIENTIST"
+  },
+  {
+    "map": "SilphCo_4F",
+    "region": "MAPSEC_SILPH_CO",
+    "name_hint": "Grunt2",
+    "script": "SilphCo_4F_EventScript_Grunt2",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKET_M"
+  },
+  {
+    "map": "SilphCo_4F",
+    "region": "MAPSEC_SILPH_CO",
+    "name_hint": "Grunt1",
+    "script": "SilphCo_4F_EventScript_Grunt1",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKET_M"
+  },
+  {
+    "map": "SilphCo_4F",
+    "region": "MAPSEC_SILPH_CO",
+    "name_hint": "Rodney",
+    "script": "SilphCo_4F_EventScript_Rodney",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SCIENTIST"
+  },
+  {
+    "map": "SilphCo_5F",
+    "region": "MAPSEC_SILPH_CO",
+    "name_hint": "Grunt2",
+    "script": "SilphCo_5F_EventScript_Grunt2",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKET_M"
+  },
+  {
+    "map": "SilphCo_5F",
+    "region": "MAPSEC_SILPH_CO",
+    "name_hint": "Dalton",
+    "script": "SilphCo_5F_EventScript_Dalton",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKER"
+  },
+  {
+    "map": "SilphCo_5F",
+    "region": "MAPSEC_SILPH_CO",
+    "name_hint": "Beau",
+    "script": "SilphCo_5F_EventScript_Beau",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SCIENTIST"
+  },
+  {
+    "map": "SilphCo_5F",
+    "region": "MAPSEC_SILPH_CO",
+    "name_hint": "Grunt1",
+    "script": "SilphCo_5F_EventScript_Grunt1",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKET_M"
+  },
+  {
+    "map": "SilphCo_6F",
+    "region": "MAPSEC_SILPH_CO",
+    "name_hint": "Grunt1",
+    "script": "SilphCo_6F_EventScript_Grunt1",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKET_M"
+  },
+  {
+    "map": "SilphCo_6F",
+    "region": "MAPSEC_SILPH_CO",
+    "name_hint": "Taylor",
+    "script": "SilphCo_6F_EventScript_Taylor",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SCIENTIST"
+  },
+  {
+    "map": "SilphCo_6F",
+    "region": "MAPSEC_SILPH_CO",
+    "name_hint": "Grunt2",
+    "script": "SilphCo_6F_EventScript_Grunt2",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKET_M"
+  },
+  {
+    "map": "SilphCo_7F",
+    "region": "MAPSEC_SILPH_CO",
+    "name_hint": "Grunt1",
+    "script": "SilphCo_7F_EventScript_Grunt1",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKET_M"
+  },
+  {
+    "map": "SilphCo_7F",
+    "region": "MAPSEC_SILPH_CO",
+    "name_hint": "Grunt2",
+    "script": "SilphCo_7F_EventScript_Grunt2",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKET_M"
+  },
+  {
+    "map": "SilphCo_7F",
+    "region": "MAPSEC_SILPH_CO",
+    "name_hint": "Grunt3",
+    "script": "SilphCo_7F_EventScript_Grunt3",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKET_M"
+  },
+  {
+    "map": "SilphCo_7F",
+    "region": "MAPSEC_SILPH_CO",
+    "name_hint": "Joshua",
+    "script": "SilphCo_7F_EventScript_Joshua",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SCIENTIST"
+  },
+  {
+    "map": "SilphCo_8F",
+    "region": "MAPSEC_SILPH_CO",
+    "name_hint": "Grunt1",
+    "script": "SilphCo_8F_EventScript_Grunt1",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKET_M"
+  },
+  {
+    "map": "SilphCo_8F",
+    "region": "MAPSEC_SILPH_CO",
+    "name_hint": "Grunt2",
+    "script": "SilphCo_8F_EventScript_Grunt2",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKET_M"
+  },
+  {
+    "map": "SilphCo_8F",
+    "region": "MAPSEC_SILPH_CO",
+    "name_hint": "Parker",
+    "script": "SilphCo_8F_EventScript_Parker",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SCIENTIST"
+  },
+  {
+    "map": "SilphCo_9F",
+    "region": "MAPSEC_SILPH_CO",
+    "name_hint": "Ed",
+    "script": "SilphCo_9F_EventScript_Ed",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SCIENTIST"
+  },
+  {
+    "map": "SilphCo_9F",
+    "region": "MAPSEC_SILPH_CO",
+    "name_hint": "Grunt2",
+    "script": "SilphCo_9F_EventScript_Grunt2",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKET_M"
+  },
+  {
+    "map": "SilphCo_9F",
+    "region": "MAPSEC_SILPH_CO",
+    "name_hint": "Grunt1",
+    "script": "SilphCo_9F_EventScript_Grunt1",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKET_M"
+  },
+  {
+    "map": "SixIsland_GreenPath",
+    "region": "MAPSEC_GREEN_PATH",
+    "name_hint": "Jaclyn",
+    "script": "SixIsland_GreenPath_EventScript_Jaclyn",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_WOMAN_1"
+  },
+  {
+    "map": "SixIsland_OutcastIsland",
+    "region": "MAPSEC_OUTCAST_ISLAND",
+    "name_hint": "Rocket",
+    "script": "SixIsland_OutcastIsland_EventScript_Rocket",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKET_M"
+  },
+  {
+    "map": "SixIsland_OutcastIsland",
+    "region": "MAPSEC_OUTCAST_ISLAND",
+    "name_hint": "Tylor",
+    "script": "SixIsland_OutcastIsland_EventScript_Tylor",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_FISHER"
+  },
+  {
+    "map": "SixIsland_OutcastIsland",
+    "region": "MAPSEC_OUTCAST_ISLAND",
+    "name_hint": "Mymo",
+    "script": "SixIsland_OutcastIsland_EventScript_Mymo",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SWIMMER_M_WATER"
+  },
+  {
+    "map": "SixIsland_OutcastIsland",
+    "region": "MAPSEC_OUTCAST_ISLAND",
+    "name_hint": "Nicole",
+    "script": "SixIsland_OutcastIsland_EventScript_Nicole",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SWIMMER_F_WATER"
+  },
+  {
+    "map": "SixIsland_OutcastIsland",
+    "region": "MAPSEC_OUTCAST_ISLAND",
+    "name_hint": "Ava",
+    "script": "SixIsland_OutcastIsland_EventScript_Ava",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SWIMMER_F_WATER"
+  },
+  {
+    "map": "SixIsland_OutcastIsland",
+    "region": "MAPSEC_OUTCAST_ISLAND",
+    "name_hint": "Geb",
+    "script": "SixIsland_OutcastIsland_EventScript_Geb",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_TUBER_M_WATER"
+  },
+  {
+    "map": "SixIsland_PatternBush",
+    "region": "MAPSEC_PATTERN_BUSH",
+    "name_hint": "Bethany",
+    "script": "SixIsland_PatternBush_EventScript_Bethany",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_WOMAN_2"
+  },
+  {
+    "map": "SixIsland_PatternBush",
+    "region": "MAPSEC_PATTERN_BUSH",
+    "name_hint": "Allison",
+    "script": "SixIsland_PatternBush_EventScript_Allison",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_WOMAN_2"
+  },
+  {
+    "map": "SixIsland_PatternBush",
+    "region": "MAPSEC_PATTERN_BUSH",
+    "name_hint": "Garret",
+    "script": "SixIsland_PatternBush_EventScript_Garret",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BUG_CATCHER"
+  },
+  {
+    "map": "SixIsland_PatternBush",
+    "region": "MAPSEC_PATTERN_BUSH",
+    "name_hint": "Jonah",
+    "script": "SixIsland_PatternBush_EventScript_Jonah",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BUG_CATCHER"
+  },
+  {
+    "map": "SixIsland_PatternBush",
+    "region": "MAPSEC_PATTERN_BUSH",
+    "name_hint": "Vance",
+    "script": "SixIsland_PatternBush_EventScript_Vance",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BUG_CATCHER"
+  },
+  {
+    "map": "SixIsland_PatternBush",
+    "region": "MAPSEC_PATTERN_BUSH",
+    "name_hint": "Nash",
+    "script": "SixIsland_PatternBush_EventScript_Nash",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_YOUNGSTER"
+  },
+  {
+    "map": "SixIsland_PatternBush",
+    "region": "MAPSEC_PATTERN_BUSH",
+    "name_hint": "Cordell",
+    "script": "SixIsland_PatternBush_EventScript_Cordell",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_YOUNGSTER"
+  },
+  {
+    "map": "SixIsland_PatternBush",
+    "region": "MAPSEC_PATTERN_BUSH",
+    "name_hint": "Dalia",
+    "script": "SixIsland_PatternBush_EventScript_Dalia",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_LASS"
+  },
+  {
+    "map": "SixIsland_PatternBush",
+    "region": "MAPSEC_PATTERN_BUSH",
+    "name_hint": "Joana",
+    "script": "SixIsland_PatternBush_EventScript_Joana",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_LASS"
+  },
+  {
+    "map": "SixIsland_PatternBush",
+    "region": "MAPSEC_PATTERN_BUSH",
+    "name_hint": "Riley",
+    "script": "SixIsland_PatternBush_EventScript_Riley",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_CAMPER"
+  },
+  {
+    "map": "SixIsland_PatternBush",
+    "region": "MAPSEC_PATTERN_BUSH",
+    "name_hint": "Marcy",
+    "script": "SixIsland_PatternBush_EventScript_Marcy",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_PICNICKER"
+  },
+  {
+    "map": "SixIsland_PatternBush",
+    "region": "MAPSEC_PATTERN_BUSH",
+    "name_hint": "Layton",
+    "script": "SixIsland_PatternBush_EventScript_Layton",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_HIKER"
+  },
+  {
+    "map": "SixIsland_RuinValley",
+    "region": "MAPSEC_RUIN_VALLEY",
+    "name_hint": "Stanly",
+    "script": "SixIsland_RuinValley_EventScript_Stanly",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_HIKER"
+  },
+  {
+    "map": "SixIsland_RuinValley",
+    "region": "MAPSEC_RUIN_VALLEY",
+    "name_hint": "Foster",
+    "script": "SixIsland_RuinValley_EventScript_Foster",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_HIKER"
+  },
+  {
+    "map": "SixIsland_RuinValley",
+    "region": "MAPSEC_RUIN_VALLEY",
+    "name_hint": "Larry",
+    "script": "SixIsland_RuinValley_EventScript_Larry",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_HIKER"
+  },
+  {
+    "map": "SixIsland_RuinValley",
+    "region": "MAPSEC_RUIN_VALLEY",
+    "name_hint": "Daryl",
+    "script": "SixIsland_RuinValley_EventScript_Daryl",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_HIKER"
+  },
+  {
+    "map": "SixIsland_RuinValley",
+    "region": "MAPSEC_RUIN_VALLEY",
+    "name_hint": "Hector",
+    "script": "SixIsland_RuinValley_EventScript_Hector",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SUPER_NERD"
+  },
+  {
+    "map": "SixIsland_WaterPath",
+    "region": "MAPSEC_WATER_PATH",
+    "name_hint": "Rose",
+    "script": "SixIsland_WaterPath_EventScript_Rose",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_WOMAN_2"
+  },
+  {
+    "map": "SixIsland_WaterPath",
+    "region": "MAPSEC_WATER_PATH",
+    "name_hint": "Edward",
+    "script": "SixIsland_WaterPath_EventScript_Edward",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKER"
+  },
+  {
+    "map": "SixIsland_WaterPath",
+    "region": "MAPSEC_WATER_PATH",
+    "name_hint": "Samir",
+    "script": "SixIsland_WaterPath_EventScript_Samir",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SWIMMER_M_WATER"
+  },
+  {
+    "map": "SixIsland_WaterPath",
+    "region": "MAPSEC_WATER_PATH",
+    "name_hint": "Denise",
+    "script": "SixIsland_WaterPath_EventScript_Denise",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SWIMMER_F_WATER"
+  },
+  {
+    "map": "SixIsland_WaterPath",
+    "region": "MAPSEC_WATER_PATH",
+    "name_hint": "Miu",
+    "script": "SixIsland_WaterPath_EventScript_Miu",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_LITTLE_GIRL"
+  },
+  {
+    "map": "SixIsland_WaterPath",
+    "region": "MAPSEC_WATER_PATH",
+    "name_hint": "Mia",
+    "script": "SixIsland_WaterPath_EventScript_Mia",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_LITTLE_GIRL"
+  },
+  {
+    "map": "SixIsland_WaterPath",
+    "region": "MAPSEC_WATER_PATH",
+    "name_hint": "Earl",
+    "script": "SixIsland_WaterPath_EventScript_Earl",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_HIKER"
+  },
+  {
+    "map": "ThreeIsland_BondBridge",
+    "region": "MAPSEC_BOND_BRIDGE",
+    "name_hint": "Nikki",
+    "script": "ThreeIsland_BondBridge_EventScript_Nikki",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_WOMAN_2"
+  },
+  {
+    "map": "ThreeIsland_BondBridge",
+    "region": "MAPSEC_BOND_BRIDGE",
+    "name_hint": "Violet",
+    "script": "ThreeIsland_BondBridge_EventScript_Violet",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_WOMAN_2"
+  },
+  {
+    "map": "ThreeIsland_BondBridge",
+    "region": "MAPSEC_BOND_BRIDGE",
+    "name_hint": "Amira",
+    "script": "ThreeIsland_BondBridge_EventScript_Amira",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_TUBER_F"
+  },
+  {
+    "map": "ThreeIsland_BondBridge",
+    "region": "MAPSEC_BOND_BRIDGE",
+    "name_hint": "Alexis",
+    "script": "ThreeIsland_BondBridge_EventScript_Alexis",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_TUBER_F"
+  },
+  {
+    "map": "ThreeIsland_BondBridge",
+    "region": "MAPSEC_BOND_BRIDGE",
+    "name_hint": "Tisha",
+    "script": "ThreeIsland_BondBridge_EventScript_Tisha",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SWIMMER_F_WATER"
+  },
+  {
+    "map": "ThreeIsland_BondBridge",
+    "region": "MAPSEC_BOND_BRIDGE",
+    "name_hint": "Joy",
+    "script": "ThreeIsland_BondBridge_EventScript_Joy",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_LITTLE_GIRL"
+  },
+  {
+    "map": "ThreeIsland_BondBridge",
+    "region": "MAPSEC_BOND_BRIDGE",
+    "name_hint": "Meg",
+    "script": "ThreeIsland_BondBridge_EventScript_Meg",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_LITTLE_GIRL"
+  },
+  {
+    "map": "VermilionCity_Gym",
+    "region": "MAPSEC_VERMILION_CITY",
+    "name_hint": "Baily",
+    "script": "VermilionCity_Gym_EventScript_Baily",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BALDING_MAN"
+  },
+  {
+    "map": "VermilionCity_Gym",
+    "region": "MAPSEC_VERMILION_CITY",
+    "name_hint": "Dwayne",
+    "script": "VermilionCity_Gym_EventScript_Dwayne",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SAILOR"
+  },
+  {
+    "map": "VermilionCity_Gym",
+    "region": "MAPSEC_VERMILION_CITY",
+    "name_hint": "Tucker",
+    "script": "VermilionCity_Gym_EventScript_Tucker",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_GENTLEMAN"
+  },
+  {
+    "map": "VictoryRoad_1F",
+    "region": "MAPSEC_KANTO_VICTORY_ROAD",
+    "name_hint": "Rolando",
+    "script": "VictoryRoad_1F_EventScript_Rolando",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_COOLTRAINER_M"
+  },
+  {
+    "map": "VictoryRoad_1F",
+    "region": "MAPSEC_KANTO_VICTORY_ROAD",
+    "name_hint": "Naomi",
+    "script": "VictoryRoad_1F_EventScript_Naomi",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_COOLTRAINER_F"
+  },
+  {
+    "map": "VictoryRoad_2F",
+    "region": "MAPSEC_KANTO_VICTORY_ROAD",
+    "name_hint": "Dawson",
+    "script": "VictoryRoad_2F_EventScript_Dawson",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_SUPER_NERD"
+  },
+  {
+    "map": "VictoryRoad_2F",
+    "region": "MAPSEC_KANTO_VICTORY_ROAD",
+    "name_hint": "Daisuke",
+    "script": "VictoryRoad_2F_EventScript_Daisuke",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BLACKBELT"
+  },
+  {
+    "map": "VictoryRoad_2F",
+    "region": "MAPSEC_KANTO_VICTORY_ROAD",
+    "name_hint": "Nelson",
+    "script": "VictoryRoad_2F_EventScript_Nelson",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKER"
+  },
+  {
+    "map": "VictoryRoad_2F",
+    "region": "MAPSEC_KANTO_VICTORY_ROAD",
+    "name_hint": "Vincent",
+    "script": "VictoryRoad_2F_EventScript_Vincent",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_MAN"
+  },
+  {
+    "map": "VictoryRoad_2F",
+    "region": "MAPSEC_KANTO_VICTORY_ROAD",
+    "name_hint": "Gregory",
+    "script": "VictoryRoad_2F_EventScript_Gregory",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_ROCKER"
+  },
+  {
+    "map": "VictoryRoad_3F",
+    "region": "MAPSEC_KANTO_VICTORY_ROAD",
+    "name_hint": "George",
+    "script": "VictoryRoad_3F_EventScript_George",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_COOLTRAINER_M"
+  },
+  {
+    "map": "VictoryRoad_3F",
+    "region": "MAPSEC_KANTO_VICTORY_ROAD",
+    "name_hint": "Alexa",
+    "script": "VictoryRoad_3F_EventScript_Alexa",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_COOLTRAINER_F"
+  },
+  {
+    "map": "VictoryRoad_3F",
+    "region": "MAPSEC_KANTO_VICTORY_ROAD",
+    "name_hint": "Colby",
+    "script": "VictoryRoad_3F_EventScript_Colby",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_COOLTRAINER_M"
+  },
+  {
+    "map": "VictoryRoad_3F",
+    "region": "MAPSEC_KANTO_VICTORY_ROAD",
+    "name_hint": "Caroline",
+    "script": "VictoryRoad_3F_EventScript_Caroline",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_COOLTRAINER_F"
+  },
+  {
+    "map": "VictoryRoad_3F",
+    "region": "MAPSEC_KANTO_VICTORY_ROAD",
+    "name_hint": "EventScript_StrengthBoulder",
+    "script": "EventScript_StrengthBoulder",
+    "trainer_type": "FLAG_HIDE_VICTORY_ROAD_2F_BOULDER",
+    "graphics_id": "OBJ_EVENT_GFX_PUSHABLE_BOULDER"
+  },
+  {
+    "map": "VictoryRoad_3F",
+    "region": "MAPSEC_KANTO_VICTORY_ROAD",
+    "name_hint": "Ray",
+    "script": "VictoryRoad_3F_EventScript_Ray",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_COOLTRAINER_M"
+  },
+  {
+    "map": "VictoryRoad_3F",
+    "region": "MAPSEC_KANTO_VICTORY_ROAD",
+    "name_hint": "Tyra",
+    "script": "VictoryRoad_3F_EventScript_Tyra",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_COOLTRAINER_F"
+  },
+  {
+    "map": "ViridianCity_Gym",
+    "region": "MAPSEC_VIRIDIAN_CITY",
+    "name_hint": "Takashi",
+    "script": "ViridianCity_Gym_EventScript_Takashi",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BLACKBELT"
+  },
+  {
+    "map": "ViridianCity_Gym",
+    "region": "MAPSEC_VIRIDIAN_CITY",
+    "name_hint": "Yuji",
+    "script": "ViridianCity_Gym_EventScript_Yuji",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_COOLTRAINER_M"
+  },
+  {
+    "map": "ViridianCity_Gym",
+    "region": "MAPSEC_VIRIDIAN_CITY",
+    "name_hint": "Atsushi",
+    "script": "ViridianCity_Gym_EventScript_Atsushi",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BLACKBELT"
+  },
+  {
+    "map": "ViridianCity_Gym",
+    "region": "MAPSEC_VIRIDIAN_CITY",
+    "name_hint": "Jason",
+    "script": "ViridianCity_Gym_EventScript_Jason",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_MAN"
+  },
+  {
+    "map": "ViridianCity_Gym",
+    "region": "MAPSEC_VIRIDIAN_CITY",
+    "name_hint": "Cole",
+    "script": "ViridianCity_Gym_EventScript_Cole",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_MAN"
+  },
+  {
+    "map": "ViridianCity_Gym",
+    "region": "MAPSEC_VIRIDIAN_CITY",
+    "name_hint": "Kiyo",
+    "script": "ViridianCity_Gym_EventScript_Kiyo",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BLACKBELT"
+  },
+  {
+    "map": "ViridianCity_Gym",
+    "region": "MAPSEC_VIRIDIAN_CITY",
+    "name_hint": "Samuel",
+    "script": "ViridianCity_Gym_EventScript_Samuel",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_COOLTRAINER_M"
+  },
+  {
+    "map": "ViridianCity_Gym",
+    "region": "MAPSEC_VIRIDIAN_CITY",
+    "name_hint": "Warren",
+    "script": "ViridianCity_Gym_EventScript_Warren",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_COOLTRAINER_M"
+  },
+  {
+    "map": "ViridianForest",
+    "region": "MAPSEC_VIRIDIAN_FOREST",
+    "name_hint": "Rick",
+    "script": "ViridianForest_EventScript_Rick",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BUG_CATCHER"
+  },
+  {
+    "map": "ViridianForest",
+    "region": "MAPSEC_VIRIDIAN_FOREST",
+    "name_hint": "Doug",
+    "script": "ViridianForest_EventScript_Doug",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BUG_CATCHER"
+  },
+  {
+    "map": "ViridianForest",
+    "region": "MAPSEC_VIRIDIAN_FOREST",
+    "name_hint": "Sammy",
+    "script": "ViridianForest_EventScript_Sammy",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BUG_CATCHER"
+  },
+  {
+    "map": "ViridianForest",
+    "region": "MAPSEC_VIRIDIAN_FOREST",
+    "name_hint": "Anthony",
+    "script": "ViridianForest_EventScript_Anthony",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BUG_CATCHER"
+  },
+  {
+    "map": "ViridianForest",
+    "region": "MAPSEC_VIRIDIAN_FOREST",
+    "name_hint": "Charlie",
+    "script": "ViridianForest_EventScript_Charlie",
+    "trainer_type": "TRAINER_TYPE_NORMAL",
+    "graphics_id": "OBJ_EVENT_GFX_BUG_CATCHER"
+  }
+]
